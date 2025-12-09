@@ -1,0 +1,2312 @@
+{
+  "name": "Вампир / Vampire",
+  "type": "npc",
+  "img": "modules/laaru-dnd5-hw/assets/images/pic/Vampire.jpg",
+  "items": [
+    {
+      "_id": "aZVC5AE0r182Ayjr",
+      "name": "Безоружный удар",
+      "type": "weapon",
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.udgFILBqYJq9tdvO"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p><em><strong>(только в форме вампира)</strong></em></p><p><em>Атака оружием в ближнем бою</em>: [[/r 1d20+9]] (+9) к броску, зона досягаемости 5 футов, одно существо.</p><div><p><em>Попадание</em>: 8 ([[/r 1d8 + 4]]) дробящего урона. Вместо нанесения урона вампир может @Compendium[laaru-dnd5-hw.actions.9pRn7Msx48S9X8KM]{захватить} цель (СЛ освобождения 18). </p><p></p></div>",
+          "chat": "<p>Существо бьёт с размаху!</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": 0,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "attunement": 0,
+        "equipped": true,
+        "rarity": "",
+        "identified": false,
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 5,
+          "long": 0,
+          "units": "ft"
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "str",
+        "actionType": "mwak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "1d8  + @mod",
+              "bludgeoning"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "weaponType": "natural",
+        "baseItem": "",
+        "properties": {
+          "ada": false,
+          "amm": false,
+          "ret": false,
+          "two": false,
+          "rch": false,
+          "lod": false,
+          "lgt": false,
+          "mgc": false,
+          "thr": false,
+          "fir": false,
+          "spc": false,
+          "rel": false,
+          "ver": false,
+          "sil": false,
+          "hvy": false,
+          "fin": false,
+          "foc": false
+        },
+        "proficient": null
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396469163,
+        "modifiedTime": 1703396469163,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.aZVC5AE0r182Ayjr"
+    },
+    {
+      "_id": "gMQ3VSeaS20wttOy",
+      "name": "Укус",
+      "type": "weapon",
+      "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.MPZe8KYYKD5uLOi5"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p><em><strong>(только в форме вампира или летучей мыши)</strong></em></p><p><em>Атака оружием в ближнем бою</em>: [[/r 1d20+9]] (+9) к броску, зона досягаемости 5 футов, одно согласное существо или существо, которое @Compendium[laaru-dnd5-hw.actions.9pRn7Msx48S9X8KM]{захвачено} вампиром, @Compendium[laaru-dnd5-hw.conditions.3yQzUJzdrHg1OlIL]{выведено из строя} или @Compendium[laaru-dnd5-hw.conditions.8LBZMAHPd6dQ8CTN]{обездвиженно}.</p><p><em>Попадание</em>: 7 ([[/r 1d6 + 4]]) колющего урона плюс 10 ([[/r 3d6]]) некротического урона. Максимум ПЗ цели уменьшается на число, равное полученному некротическому урону, а вампир восстанавливает такое же количество ПЗ.</p><div><p>Уменьшение максимума ПЗ длится до тех пор, пока цель не завершит долгий отдых. Цель умирает, если этот эффект уменьшает её максимум ПЗ до 0. Гуманоид, убитый этим способом, а после закопанный в землю, восстаёт следующей ночью в качестве @Compendium[laaru-dnd5-hw.monsters.9dmDJDLWtvtihCks]{вампирского отродья}, находящегося под контролем этого вампира. </p></div><div><p></p></div>",
+          "chat": "<p>Атака укусом!</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": 0,
+        "price": {
+          "value": 0,
+          "denomination": "gp"
+        },
+        "attunement": 0,
+        "equipped": true,
+        "rarity": "",
+        "identified": false,
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 5,
+          "long": 0,
+          "units": "ft"
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "str",
+        "actionType": "mwak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "1d6  + @mod",
+              "piercing"
+            ],
+            [
+              "3d6",
+              "necrotic"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "armor": {
+          "value": 10
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "weaponType": "natural",
+        "baseItem": "",
+        "properties": {
+          "ada": false,
+          "amm": false,
+          "ret": false,
+          "two": false,
+          "rch": false,
+          "lod": false,
+          "lgt": false,
+          "mgc": false,
+          "thr": false,
+          "fir": false,
+          "spc": false,
+          "rel": false,
+          "ver": false,
+          "sil": false,
+          "hvy": false,
+          "fin": false,
+          "foc": false
+        },
+        "proficient": null
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396470754,
+        "modifiedTime": 1703396470754,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.gMQ3VSeaS20wttOy"
+    },
+    {
+      "_id": "MQafIRfb0uZi7DJp",
+      "name": "Мультиатака",
+      "type": "feat",
+      "img": "icons/skills/melee/blade-tips-triple-steel.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.exn4cR3Tpa5zhSdr"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p><em><strong>(только в форме вампира)</strong></em></p><p>Вампир совершает две атаки, только одна из которых может быть укусом. </p>",
+          "chat": "<p>У существа есть мультиатака.</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396490352,
+        "modifiedTime": 1703396490352,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.MQafIRfb0uZi7DJp"
+    },
+    {
+      "_id": "wLEEc2Pj8GPZB9EH",
+      "name": "Обворожение",
+      "type": "feat",
+      "img": "icons/magic/air/wind-tornado-spiral-pink-purple.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 200000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.v66eQJlCAjvLZjnW"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Вампир выбирает целью одного гуманоида, которого видит в пределах 30 футов от себя. Если цель видит вампира, она должна пройти испытание Мудрости со СЛ 17 против этой магии, при провале она @Compendium[laaru-dnd5-hw.conditions.5vKRVm8wXReUJasS]{обворожена} вампиром. Обворожённая цель считает вампира верным другом, о котором нужно заботиться и которого нужно защищать. Хотя цель не находится под контролем вампира, она относится к его просьбам и действиям максимально благосклонно и будет согласной целью для укуса вампира.</p><p>Каждый раз, когда вампир или спутники вампира причиняют цели вред, она может повторить испытание, при успехе эффект для неё прекращается. В противном случае эффект длится 24 часа, либо пока вампир не будет уничтожен, либо пока вампир с целью не окажутся на разных планах бытия, либо пока вампир не использует бонусное действие, чтобы прекратить эффект. </p><p></p>",
+          "chat": "<p>Существо выбирает целью одного гуманоида, которого видит в пределах 30 футов от себя. Если цель видит его, она должна пройти испытание Мудрости против этой магии, при провале она @Compendium[laaru-dnd5-hw.conditions.5vKRVm8wXReUJasS]{обворожена}. Обворожённая цель считает существо верным другом, о котором нужно заботиться и которого нужно защищать. Хотя цель не находится под его контролем, она относится к его просьбам и действиям максимально благосклонно и будет согласной целью для укуса.</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "save",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "wis",
+          "dc": 17,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396544329,
+        "modifiedTime": 1703396544329,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.wLEEc2Pj8GPZB9EH"
+    },
+    {
+      "_id": "bJ0fU6TeQUyBtUQj",
+      "name": "Дети ночи",
+      "type": "feat",
+      "img": "icons/magic/death/skull-trio-badge-purple.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 300000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.monsters.bwRNqsC1FVcgTLfp.Item.cRCwhqVIdG2aAUii"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Вампир магически вызывает [[/r 2d4]] стаи @Compendium[laaru-dnd5-hw.monsters.5EwHaqgopo5PLhev]{крыс} или @Compendium[laaru-dnd5-hw.monsters.JtJ8uMftZ9hPQGHP]{летучих мышей}, при условии что на небе нет солнца. Находясь под открытым небом, вампир может вместо этого вызвать [[/r 3d6]] @Compendium[laaru-dnd5-hw.monsters.reTxudLmL6ldE6xE]{волков}. Вызванные существа приходят через [[/r 1d4]] раунда, действуют как союзники вампира и подчиняются его устным приказам. Животные остаются на 1 час либо пока вампир не умрет или не отпустит их в качестве бонусного действия. </p><div><p></p></div>",
+          "chat": "<p>Существо магически вызывает помощь в виде животных!</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 1,
+          "max": "1",
+          "per": "day",
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396545454,
+        "modifiedTime": 1703396545454,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.bJ0fU6TeQUyBtUQj"
+    },
+    {
+      "_id": "EvHydbhqG9vRwSWN",
+      "name": "Легендарная устойчивость",
+      "type": "feat",
+      "img": "icons/equipment/shield/kite-wooden-oak-glow.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 500000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.37BIsAJVl26BaSf0"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p><strong>(3 в день)</strong></p><p>Если существо проваливает испытание, оно может вместо этого сделать его успешным. </p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "special",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "attribute",
+          "target": "resources.legres.value",
+          "amount": 1,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396546863,
+        "modifiedTime": 1703396546863,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.EvHydbhqG9vRwSWN"
+    },
+    {
+      "_id": "3DzPQboJMIZPkK8I",
+      "name": "Легендарное действие: Перемещение",
+      "type": "feat",
+      "img": "icons/skills/movement/feet-winged-boots-brown.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 900000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.kPYziOBLtqbq23Bg"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Вампир перемещается на расстояние вплоть до значения скорости, не провоцируя @Compendium[laaru-dnd5-hw.actions.VYUx2EEt4eJxOamp]{внеочередные атаки}</p>",
+          "chat": "<p>Существо перемещается на расстояние вплоть до значения скорости, не провоцируя внеочередные атаки.</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "legendary",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "attribute",
+          "target": "resources.legact.value",
+          "amount": 1,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396548222,
+        "modifiedTime": 1703396548222,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.3DzPQboJMIZPkK8I"
+    },
+    {
+      "_id": "TlTCFuCUD0Hk9opI",
+      "name": "Легендарное действие: Безоружный удар",
+      "type": "feat",
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1000000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.z04DeHlyK7bezBW2"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Существо совершает один безоружный удар.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "legendary",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "attribute",
+          "target": "resources.legact.value",
+          "amount": 1,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396550342,
+        "modifiedTime": 1703396550342,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.TlTCFuCUD0Hk9opI"
+    },
+    {
+      "_id": "zVzxKTZzYKpuQFUU",
+      "name": "Легендарное действие: Укус",
+      "type": "feat",
+      "img": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1100000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.SJI7dwMg2KYdrufQ"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Существо совершает одну атаку укусом.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "legendary",
+          "cost": 2,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "attribute",
+          "target": "resources.legact.value",
+          "amount": 2,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396552390,
+        "modifiedTime": 1703396552390,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.zVzxKTZzYKpuQFUU"
+    },
+    {
+      "_id": "c10ccydfMR1tOx2x",
+      "name": "Перевёртыш",
+      "type": "feat",
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "flags": {
+        "midi-qol": {
+          "effectActivation": false
+        },
+        "midiProperties": {
+          "nodam": false,
+          "fulldam": false,
+          "halfdam": false,
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "rollOther": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.monsters.bwRNqsC1FVcgTLfp.Item.RUlrBRsGryxl26w9"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Если вампир не находится под солнечным светом или в текущей воде, он может использовать действие, чтобы превратиться в летучую мышь маленького размера, облако тумана среднего размера или же принять свою истинную форму.</p><p>Находясь в форме летучей мыши, вампир не может говорить, его скорость ходьбы равна 5 футам, и у него скорость полёта 30 футов. Его параметры, кроме размера и скорости, не меняются в зависимости от формы. Все, что он носит, превращается вместе с ним, а то, что он держит, - нет. Он возвращается в истинную форму, если умирает.</p><p>Находясь в форме тумана, вампир не может совершать действий, говорить и манипулировать объектами. Он ничего не весит, обладает скоростью полёта 20 футов, может парить и может входить в пространство враждебных существ и останавливаться там. Кроме того, если через некое пространство может проходить воздух, то это же может сделать и туман без протискивания, хотя он и не может пройти сквозь воду. У него преимущество к испытаниям Силы, Ловкости и Выносливости. Он невосприимчив к немагическому урону, за исключением урона, который получает от солнечного света. </p><p></p>",
+          "chat": "<p>Существо может использовать действие, чтобы превратиться в летучую мышь маленького @UUID[Compendium.laaru-dnd5-hw.conditions.sDPntYBdmN7jMZc6]{размера}, облако тумана среднего размера или же принять свою истинную форму.</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396584718,
+        "modifiedTime": 1703396584718,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.c10ccydfMR1tOx2x"
+    },
+    {
+      "_id": "EU0YzA0q0qvn2DLs",
+      "name": "Туманный побег",
+      "type": "feat",
+      "img": "icons/magic/air/wind-vortex-swirl-blue.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 600000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.QbKGzX3I9KnsUvbZ"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Если ПЗ вампира опускаются до 0 за пределами места отдыха, он, вместо того чтобы потерять сознание, превращается в облако тумана (как сказано в описании особенности Перевертыш), при условии что он не находится под солнечным светом или в текущей воде. Если он не может превратиться, он уничтожается.</p><p>Пока у вампира в форме тумана 0 ПЗ, он не может вернуться в форму вампира и обязан добраться до места отдыха в течение 2 часов, иначе будет уничтожен. Достигнув места отдыха, он принимает форму вампира. После этого он @Compendium[laaru-dnd5-hw.conditions.ER9Ol8MCW89tNbye]{парализован}, пока не восстановит хотя бы 1 ПЗ. Проведя 1 час вместе отдыха с 0 ПЗ, он восстанавливает 1 ПЗ. </p><p></p>",
+          "chat": "<p>Существо превращается в облако тумана.</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396586518,
+        "modifiedTime": 1703396586518,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.EU0YzA0q0qvn2DLs"
+    },
+    {
+      "_id": "4NN4K0F28pqLZAkj",
+      "name": "Паучьи лапы",
+      "type": "feat",
+      "img": "icons/creatures/invertebrates/spider-beetle-runed-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 700000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.W2AG1aRCKQdKmReW"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<div><div><p>Вампир может лазать по труднодоступным поверхностям, в том числе по потолку. Проверка характеристики для этого не требуется. </p></div></div>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396588647,
+        "modifiedTime": 1703396588647,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.4NN4K0F28pqLZAkj"
+    },
+    {
+      "_id": "W8od98KWxlo4RpO9",
+      "name": "Слабости вампира",
+      "type": "feat",
+      "img": "icons/magic/control/encase-creature-monster-hold.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 800000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.yiYpqlWtQ6Hb46wg"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Вампир обладает следующими слабостями:</p><p><em><strong>Гиперчувствительность к солнцу</strong>.</em> Вампир получает 20 лучистого урона, если начинает свой ход на солнечном свету. Пока вампир на солнечном свету, он получает помеху к броскам атаки и проверкам характеристики.</p><p><em><strong>Запрет</strong>. </em>Вампир не может войти в жилище без приглашения одного из обитателей.</p><p><em><strong>Кол в сердце</strong></em>. Если колющее оружие, изготовленное из дерева, вонзить в сердце вампира, пока он @Compendium[laaru-dnd5-hw.conditions.3yQzUJzdrHg1OlIL]{выведен из строя} в его месте отдыха, вампир @Compendium[laaru-dnd5-hw.conditions.ER9Ol8MCW89tNbye]{парализован}, пока кол не вынут.</p><p><em><strong>Урон от текущей воды</strong>.</em> Вампир получает 20 урона кислотой, если заканчивает свой ход в текущей воде. </p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396590335,
+        "modifiedTime": 1703396590335,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.W8od98KWxlo4RpO9"
+    },
+    {
+      "_id": "1JYruUI8kYQK7UEc",
+      "name": "Легендарные действия",
+      "type": "feat",
+      "img": "icons/magic/light/hand-sparks-glow-yellow.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1200000,
+      "flags": {
+        "core": {
+          "sourceId": "Item.xg7rUmS397AP08Hx"
+        },
+        "betterRolls5e": {
+          "quickOther": {
+            "context": "",
+            "value": true,
+            "altValue": true,
+            "type": "Boolean"
+          },
+          "quickDesc": {
+            "value": true,
+            "altValue": true,
+            "type": "Boolean"
+          },
+          "quickProperties": {
+            "value": true,
+            "altValue": true,
+            "type": "Boolean"
+          },
+          "quickFlavor": {
+            "value": true,
+            "altValue": true,
+            "type": "Boolean"
+          },
+          "quickAttack": {
+            "type": "Boolean",
+            "value": true,
+            "altValue": true
+          },
+          "quickSave": {
+            "type": "Boolean",
+            "value": true,
+            "altValue": true
+          },
+          "quickDamage": {
+            "type": "Array",
+            "value": [],
+            "altValue": [],
+            "context": []
+          },
+          "quickCharges": {
+            "type": "Boolean",
+            "value": {
+              "use": true,
+              "resource": true,
+              "charge": true
+            },
+            "altValue": {
+              "use": true,
+              "resource": true,
+              "charge": true
+            }
+          },
+          "quickTemplate": {
+            "type": "Boolean",
+            "value": true,
+            "altValue": true
+          },
+          "quickPrompt": {
+            "type": "Boolean",
+            "value": false,
+            "altValue": false
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<div><p>Вампир может совершить <strong>3</strong> легендарных действия, выбирая из представленных ниже вариантов. За один раз можно использовать только одно легендарное действие и только в конце хода другого существа. Вампир восстанавливает использованные легендарные действия в начале своего хода.</p></div><div><ul class=\"rd__list\"><li class=\"rd__li \"><strong>Перемещение</strong></li><li class=\"rd__li \"><strong>Безоружный удар</strong></li><li class=\"rd__li \"><strong>Укус (стоит 2 действия)</strong></li></ul></div>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396593007,
+        "modifiedTime": 1703396593007,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.1JYruUI8kYQK7UEc"
+    },
+    {
+      "_id": "F5nbw2taDXNVBnEg",
+      "name": "Регенерация",
+      "type": "feat",
+      "img": "icons/skills/wounds/anatomy-organ-heart-red.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1300000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.v1GfV1LeWYidgP3T"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Вампир восстанавливает <strong>20 </strong>ПЗ в начале своего хода, если у него есть хотя бы <strong>1 </strong>ПЗ и он не находится на солнечном свету или в текущей воде. Если вампир получает лучистый урон или урон от святой воды, эта особенность не действует в начале следующего хода вампира. </p>",
+          "chat": "<p>Регенерация!</p>",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396594671,
+        "modifiedTime": 1703396594671,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.F5nbw2taDXNVBnEg"
+    },
+    {
+      "_id": "pHcQXQolUFLBlxbz",
+      "name": "Эффекты местности",
+      "type": "feat",
+      "img": "icons/environment/wilderness/cave-entrance-mountain-blue.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1400000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.world.changed.Actor.Uf3yMzo64bQwdyB2.Item.AUs8M3NfpdpEuCYF"
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<p>Местность, окружающая логово вампира, искажается из-за присутствия этого существа, что создаёт один или несколько из следующих эффектов:</p><ul><li>В окрестностях значительно увеличиваются популяции волков, крыс и летучих мышей.</li><li>Растения в пределах 500 футов от логова усыхают, а их стволы и ветви становятся кривыми и колючими.</li><li>Тени, отброшенные в пределах 500 футов от логова, кажутся неестественно вытянутыми и иногда шевелятся, словно живые.</li><li>Стелющийся туман покрывает землю в пределах 500 футов от логова вампира. Иногда этот туман принимает жуткие формы, вроде цепких лап и извивающихся змей.</li></ul><p>Если вампир умирает, эти эффекты исчезают через <a title=\"2d6\" data-mode=\"roll\" data-flavor data-formula=\"2d6\"> [[/r 2d6]]</a> дней. </p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "MM",
+          "book": "",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "",
+          "cost": 0,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "other",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "pCP1vpmxw8iemq57": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1703396596014,
+        "modifiedTime": 1703396596014,
+        "lastModifiedBy": "pCP1vpmxw8iemq57"
+      },
+      "_key": "!actors.items!gOR3l1H6AtGh50dn.pHcQXQolUFLBlxbz"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "tidy5e-sheet": {
+      "allow-edit": true
+    },
+    "core": {
+      "sourceId": "Compendium.laaru-dnd5-hw.monsters.Actor.bwRNqsC1FVcgTLfp"
+    },
+    "midi-qol": {
+      "concentration-damage": 0
+    },
+    "scene-packer": {
+      "hash": "de45c489539ed6bd7f8d92d81fbd26ba4b0c5659"
+    }
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 18,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "dex": {
+        "value": 18,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
+        "value": 18,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "int": {
+        "value": 17,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "wis": {
+        "value": 15,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "cha": {
+        "value": 18,
+        "proficient": 1,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 16,
+        "calc": "natural",
+        "formula": "@attributes.ac.armor + @abilities.dex.mod +2"
+      },
+      "hp": {
+        "value": 144,
+        "max": 144,
+        "temp": 0,
+        "tempmax": 0,
+        "formula": "17d8 + 68"
+      },
+      "init": {
+        "ability": "",
+        "bonus": "0"
+      },
+      "movement": {
+        "burrow": 0,
+        "climb": 0,
+        "fly": 0,
+        "swim": 0,
+        "walk": 30,
+        "units": "ft",
+        "hover": false
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "darkvision": 120,
+        "blindsight": 0,
+        "tremorsense": 0,
+        "truesight": 0,
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": ""
+    },
+    "details": {
+      "biography": {
+        "value": "<div class=\"rd__b  rd__b--1\">\n<div class=\"rd__b  rd__b--2\">\n<blockquote>\n<p>«Я древний, я сама земля! Моё происхождение затеряно во тьме прошлого. Я был воином, добрым и справедливым, Я карал неправедных, словно гнев бога правосудия, но годы войны и убийств сточили мою душу, как ветер стачивает камень в песок».</p>\n<p style=\"text-align:right\"><em>—граф Страд фон Зарович</em></p>\n</blockquote>\n<p>Вампиры, обитатели вечной ночи, тянутся к живым, которыми сами они уже перестали быть, чтобы утолить голод их кровью. Вампиры избегают солнечного света, так как он их обжигает. Они не отбрасывают тени, и у них нет отражения, поэтому вампиры, желающие оставаться среди живых незамеченными, держатся в тени и подальше от отражающих поверхностей.</p>\n<p><strong>Тёмные желания</strong>. Вне зависимости от того, помнит ли вампир свою прошлую жизнь, его эмоциональные привязанности усыхают, а чистые чувства искажаются, ведь он стал нежитью. Любовь становится одержимостью, а дружба — горькой завистью. Вместо эмоций вампир гонится за физическим воплощением желаемого, так что вампир, желающий любви, может ухлёстывать за молодой красоткой. Ребёнок может привлечь внимание вампира, одержимого молодостью и потенциалом. Другие окружают себя предметами искусства, книгами или зловещими вещами, такими как пыточные приспособления и трофеи с убитых жертв.</p>\n<p><strong>Рождающиеся в смерти.</strong> Большинство жертв вампира становятся вампирскими отродьями — прожорливыми существами с вампирской жаждой крови, которые подчиняются создавшему их вампиру. Если настоящий вампир позволит отродью отпить крови из своего тела, отродье станет истинным вампиром, не подчиняющимся хозяину. Мало какой вампир добровольно откажется от такой власти над своим отродьем. Вампирское отродье также обретает свободу воли, если его создатель будет уничтожен.</p>\n<p><strong>Прикованные к могиле.</strong> Каждый вампир связан со своим гробом, склепом или местом захоронения, в котором вынужден отдыхать днём. Если вампир не был полноценно погребён, он должен лежать под футом земли в месте, в котором он стал нежитью. Вампир может переместить своё захоронение, перевезя гроб или значительное количество могильной земли в другое место. Некоторые вампиры так устраивают себе несколько мест для отдыха.</p>\n<p><strong>Природа нежити</strong>. Вампиры и вампирские отродья не нуждаются в воздухе.</p>\n<p><strong>Логово вампира. </strong>Вампир устраивает логово в большом, но удобном для обороны месте. Это может быть замок, укреплённый особняк или монастырь за высокими стенами. Свой гроб он прячет в подземном склепе или убежище, которое охраняют вампирские отродья или другие верные слуги ночи.</p>\n<div class=\"rd__b  rd__b--3\">\n</div>\n<div class=\"rd__b-inset \">ВАМПИРЫ — ПЕРСОНАЖИ ИГРОКОВ<br />Игровые параметры персонажей игроков, превращённых в вампирских отродий, а после в истинных вампиров, не меняются, за исключением того, что значения Силы, Ловкости и Выносливости персонажа становятся равны 18, если только уже не были выше. Кроме того, персонаж получает типичные для вампира устойчивости к урону, ночное зрение, особенности и действия. Броски атаки и урона для атак вампира связаны с Силой, СЛ испытаний против Обворожения равна 8+ бонус умения вампира + модификатор Харизмы вампира. Мировоззрение персонажа становится принципиальным злым. Мастер может взять на себя управление этим персонажем, пока вампиризм не будет отменён заклинанием @Compendium[laaru-dnd5-hw.spells.3DmrqW87SyWdaa8T]{Желание} или пока персонажа не убьют и не воскресят<br />\n<div class=\"float-clear\"> </div>\n</div>\n<div class=\"rd__b-inset \">\n<div class=\"float-clear\">Страд Фон Зарович <br />Выдающийся мыслитель и умелый воин при жизни, Страд фон Зарович сражался за свой народ в бесчисленных битвах. Когда война и убийства лишили его юности и сил, он поселился в уединённой долине Баровии. Он воздвиг замок на пике скалы, из которого обозревал свои земли. Брат Сергей поселился вместе с ним в замке Рейвенлофт, став советником и постоянным спутником Страда.</div>\n<div class=\"float-clear\">В своём брате Страд видел всё, что сам потерял. Сергей был молод и красив, а Страд — стар и покрыт шрамами. Их взаимоотношения были пропитаны обидой, в конечном счёте превратившейся в ненависть. Возлюбленная Страда Татьяна ушла от него к Сергею, дав клятву выйти за него замуж. В отчаянной попытке завоевать сердце Татьяны Страд заключил сделку с тёмными силами, сделавшими его бессмертным. На свадьбе Сергея и Татьяны он бросил вызов брату и убил его. Татьяна же убежала и сбросилась со стен Рейвенлофта. Стражники Страда увидели, в какое чудовище он превратился, и расстреляли его из луков, но он не погиб. Он стал вампиром — первым вампиром, как утверждают многие мудрецы.</div>\n<div class=\"float-clear\">За долгие века стремление Страда к жизни и молодости лишь усилилось. Он бродит по темному замку, проклиная живых за то, что они обокрали его, и не винит себя при этом в разыгравшейся трагедии.</div>\n</div>\n</div>\n</div>\n<div class=\"rd__b  rd__b--1\">\n<div class=\"rd__b  rd__b--2\"><span class=\"rd__h rd__h--2\" data-title-index=\"2056\"><span class=\"entry-title-inner\"><br /></span></span>\n<p><strong>Эффекты местности </strong></p>\n<p>Местность, окружающая логово вампира, искажается из-за присутствия этого существа, что создаёт один или несколько из следующих эффектов:</p>\n<ul>\n<li>В окрестностях значительно увеличиваются популяции волков, крыс и летучих мышей.</li>\n<li>Растения в пределах 500 футов от логова усыхают, а их стволы и ветви становятся кривыми и колючими.</li>\n<li>Тени, отброшенные в пределах 500 футов от логова, кажутся неестественно вытянутыми и иногда шевелятся, словно живые.</li>\n<li>Стелющийся туман покрывает землю в пределах 500 футов от логова вампира. Иногда этот туман принимает жуткие формы, вроде цепких лап и извивающихся змей.</li>\n</ul>\n<p>Если вампир умирает, эти эффекты исчезают через [[/r 2d6]] дней. </p>\n</div>\n</div>",
+        "public": ""
+      },
+      "alignment": "принципиальная злая",
+      "race": null,
+      "type": {
+        "value": "undead",
+        "subtype": "перевёртыш",
+        "swarm": "",
+        "custom": ""
+      },
+      "environment": "Urban",
+      "cr": 13,
+      "spellLevel": 0,
+      "source": {
+        "custom": "MM"
+      }
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [
+          "necrotic",
+          "physical"
+        ],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": "все языки, которые знал при жизни"
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "skills": {
+      "acr": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ani": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "arc": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ath": {
+        "value": 0,
+        "ability": "str",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "dec": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "his": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ins": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "itm": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "inv": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "med": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "nat": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prc": {
+        "value": 1,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prf": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "per": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "rel": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "slt": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ste": {
+        "value": 1,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "sur": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      }
+    },
+    "tools": {},
+    "spells": {
+      "spell1": {
+        "value": 0,
+        "override": null
+      },
+      "spell2": {
+        "value": 0,
+        "override": null
+      },
+      "spell3": {
+        "value": 0,
+        "override": null
+      },
+      "spell4": {
+        "value": 0,
+        "override": null
+      },
+      "spell5": {
+        "value": 0,
+        "override": null
+      },
+      "spell6": {
+        "value": 0,
+        "override": null
+      },
+      "spell7": {
+        "value": 0,
+        "override": null
+      },
+      "spell8": {
+        "value": 0,
+        "override": null
+      },
+      "spell9": {
+        "value": 0,
+        "override": null
+      },
+      "pact": {
+        "value": 0,
+        "override": null
+      },
+      "spell0": {
+        "value": 0,
+        "override": null
+      }
+    },
+    "bonuses": {
+      "mwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "msak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rsak": {
+        "attack": "",
+        "damage": ""
+      },
+      "abilities": {
+        "check": "",
+        "save": "",
+        "skill": ""
+      },
+      "spell": {
+        "dc": ""
+      }
+    },
+    "resources": {
+      "legact": {
+        "value": 3,
+        "max": 3
+      },
+      "legres": {
+        "value": 3,
+        "max": 3
+      },
+      "lair": {
+        "value": false,
+        "initiative": 20
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Вампир",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "flags": {},
+    "randomImg": false,
+    "light": {
+      "alpha": 0.25,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "type": null,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "attenuation": 0.5
+    },
+    "texture": {
+      "src": "modules/laaru-dnd5-hw/assets/images/MM/Vampire.png",
+      "tint": null,
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": true,
+      "range": 120,
+      "brightness": 0,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.1",
+    "coreVersion": "11.315",
+    "createdTime": 1669048496625,
+    "modifiedTime": 1722082392789,
+    "lastModifiedBy": "Pjz5fak4ROQCts3S"
+  },
+  "folder": "26lyqwqMIFeyX8fs",
+  "ownership": {
+    "default": 0,
+    "Pjz5fak4ROQCts3S": 3
+  },
+  "_id": "gOR3l1H6AtGh50dn",
+  "sort": 0,
+  "_key": "!actors!gOR3l1H6AtGh50dn"
+}

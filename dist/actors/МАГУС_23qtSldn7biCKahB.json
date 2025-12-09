@@ -1,0 +1,5553 @@
+{
+  "name": "МАГУС",
+  "type": "character",
+  "_id": "23qtSldn7biCKahB",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 16,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "dex": {
+        "value": 13,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
+        "value": 15,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "int": {
+        "value": 15,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "wis": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "cha": {
+        "value": 12,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": null,
+        "calc": "default",
+        "formula": ""
+      },
+      "hp": {
+        "value": 0,
+        "max": null,
+        "temp": null,
+        "tempmax": null,
+        "bonuses": {
+          "level": "",
+          "overall": ""
+        }
+      },
+      "init": {
+        "ability": "",
+        "bonus": ""
+      },
+      "movement": {
+        "burrow": null,
+        "climb": null,
+        "fly": null,
+        "swim": null,
+        "walk": null,
+        "units": null,
+        "hover": false
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "darkvision": null,
+        "blindsight": null,
+        "tremorsense": null,
+        "truesight": null,
+        "units": null,
+        "special": ""
+      },
+      "spellcasting": "int",
+      "death": {
+        "success": 0,
+        "failure": 0
+      },
+      "exhaustion": 0,
+      "inspiration": false
+    },
+    "details": {
+      "biography": {
+        "value": "",
+        "public": ""
+      },
+      "alignment": "",
+      "race": null,
+      "background": null,
+      "originalClass": "",
+      "xp": {
+        "value": 355000
+      },
+      "appearance": "",
+      "trait": "",
+      "ideal": "",
+      "bond": "",
+      "flaw": ""
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": ""
+      },
+      "weaponProf": {
+        "value": [
+          "sim",
+          "mar"
+        ],
+        "custom": ""
+      },
+      "armorProf": {
+        "value": [
+          "lgt",
+          "med",
+          "shl"
+        ],
+        "custom": ""
+      },
+      "toolProf": {
+        "value": [],
+        "custom": ""
+      },
+      "dm": {
+        "amount": {},
+        "bypasses": []
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "skills": {
+      "acr": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ani": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "arc": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ath": {
+        "value": 0,
+        "ability": "str",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "dec": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "his": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ins": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "itm": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "inv": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "med": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "nat": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prc": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prf": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "per": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "rel": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "slt": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ste": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "sur": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      }
+    },
+    "tools": {},
+    "spells": {
+      "spell1": {
+        "value": 0,
+        "override": null
+      },
+      "spell2": {
+        "value": 0,
+        "override": null
+      },
+      "spell3": {
+        "value": 0,
+        "override": null
+      },
+      "spell4": {
+        "value": 0,
+        "override": null
+      },
+      "spell5": {
+        "value": 0,
+        "override": null
+      },
+      "spell6": {
+        "value": 0,
+        "override": null
+      },
+      "spell7": {
+        "value": 0,
+        "override": null
+      },
+      "spell8": {
+        "value": 0,
+        "override": null
+      },
+      "spell9": {
+        "value": 0,
+        "override": null
+      },
+      "pact": {
+        "value": 0,
+        "override": null
+      }
+    },
+    "bonuses": {
+      "mwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "msak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rsak": {
+        "attack": "",
+        "damage": ""
+      },
+      "abilities": {
+        "check": "",
+        "save": "",
+        "skill": ""
+      },
+      "spell": {
+        "dc": ""
+      }
+    },
+    "resources": {
+      "primary": {
+        "value": null,
+        "max": null,
+        "sr": false,
+        "lr": false,
+        "label": ""
+      },
+      "secondary": {
+        "value": null,
+        "max": null,
+        "sr": false,
+        "lr": false,
+        "label": ""
+      },
+      "tertiary": {
+        "value": null,
+        "max": null,
+        "sr": false,
+        "lr": false,
+        "label": ""
+      }
+    },
+    "favorites": []
+  },
+  "prototypeToken": {
+    "name": "Новый Актёр (58)",
+    "displayName": 0,
+    "actorLink": true,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [
+    {
+      "name": "Чешуйчатый доспех",
+      "type": "equipment",
+      "system": {
+        "description": {
+          "value": "<p>Этот доспех состоит из кожаных куртки и поножей (а также, возможно, отдельной юбки), покрытых перекрывающимися кусочками металла, похожими на рыбную чешую. В комплект входят рукавицы.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "PHB",
+          "page": "144",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": 45,
+        "price": {
+          "value": 50,
+          "denomination": "gp"
+        },
+        "attunement": 0,
+        "equipped": true,
+        "rarity": "",
+        "identified": false,
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": 0,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "armor": {
+          "value": 14,
+          "type": "medium",
+          "dex": 2
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "baseItem": "scalemail",
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": null,
+        "stealth": true,
+        "proficient": null,
+        "unidentified": {
+          "description": ""
+        },
+        "type": {
+          "value": "medium",
+          "baseItem": "scalemail"
+        },
+        "container": null,
+        "properties": [
+          "stealthDisadvantage"
+        ]
+      },
+      "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Scale Mail"
+        },
+        "plutonium": {
+          "page": "items.html",
+          "source": "PHB",
+          "hash": "scale%20mail_phb"
+        },
+        "scene-packer": {
+          "hash": "c98226f107ad7f0182090fefc4788b9b6143413f"
+        },
+        "dnd5e": {}
+      },
+      "effects": [],
+      "_id": "lvx7rVALQrQb2XTx",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488080066,
+        "modifiedTime": 1706488080066,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.lvx7rVALQrQb2XTx"
+    },
+    {
+      "name": "Щит",
+      "type": "equipment",
+      "system": {
+        "description": {
+          "value": "<p>Щит изготавливается из дерева или металла, и несётся одной рукой. Использование щита увеличивает КД на 2. Вы получаете преимущество только от одного щита одновременно.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "PHB",
+          "page": "144",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": 6,
+        "price": {
+          "value": 10,
+          "denomination": "gp"
+        },
+        "attunement": 0,
+        "equipped": true,
+        "rarity": "",
+        "identified": false,
+        "activation": {
+          "type": "reaction",
+          "cost": 1,
+          "condition": "Which you take when you are hit by an attack or targeted by the magic missile spell"
+        },
+        "duration": {
+          "value": "1",
+          "units": "round"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "self",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": 0,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "",
+        "actionType": "util",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "armor": {
+          "value": 2,
+          "type": "shield",
+          "dex": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "baseItem": "",
+        "speed": {
+          "value": null,
+          "conditions": ""
+        },
+        "strength": null,
+        "stealth": false,
+        "proficient": null
+      },
+      "img": "icons/equipment/shield/oval-wooden-boss-steel.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Shield"
+        },
+        "plutonium": {
+          "page": "items.html",
+          "source": "PHB",
+          "hash": "shield_phb"
+        },
+        "_sheetTab": "description",
+        "dynamiceffects": {
+          "equipActive": true,
+          "alwaysActive": false,
+          "effects": [
+            {
+              "modSpecKey": "data.attributes.ac.value",
+              "value": "5",
+              "mode": "+",
+              "targetSpecific": false,
+              "id": 1,
+              "itemId": "sEwmlXP3wXnd41oR",
+              "active": true,
+              "_targets": []
+            }
+          ]
+        },
+        "midi-qol": {
+          "onUseMacroName": ""
+        },
+        "scene-packer": {
+          "hash": "94b3871b136e060a9d361f0e82e5dcde2abb62a9"
+        }
+      },
+      "effects": [
+        {
+          "name": "Shield",
+          "icon": "icons/equipment/shield/oval-wooden-boss-steel.webp",
+          "changes": [
+            {
+              "key": "system.attributes.ac.bonus",
+              "mode": 2,
+              "value": "+5",
+              "priority": 20
+            }
+          ],
+          "disabled": false,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "origin": null,
+          "tint": null,
+          "transfer": false,
+          "flags": {
+            "dae": {
+              "selfTarget": null,
+              "selfTargetAlways": null
+            },
+            "plutonium": {
+              "dedupeId": "shield"
+            }
+          },
+          "_id": "hzQdCAC3gFDfLREf",
+          "description": "",
+          "statuses": [],
+          "_key": "!actors.items.effects!23qtSldn7biCKahB.kTArdYLrBZ8wmANI.hzQdCAC3gFDfLREf"
+        }
+      ],
+      "_id": "kTArdYLrBZ8wmANI",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488080281,
+        "modifiedTime": 1706488080281,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.kTArdYLrBZ8wmANI"
+    },
+    {
+      "name": "Арбалет, лёгкий",
+      "type": "weapon",
+      "system": {
+        "description": {
+          "value": "<p>Небольшой арбалет с деревянным древком и натянутой тетивой, способен выпускать болты, пробивающие даже тяжелую броню на близком расстоянии.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "PHB",
+          "page": "149",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": 5,
+        "price": {
+          "value": 25,
+          "denomination": "gp"
+        },
+        "attunement": 0,
+        "equipped": false,
+        "rarity": "",
+        "identified": false,
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 80,
+          "long": 320,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "ammo",
+          "target": "",
+          "amount": 1,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "rwak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "1d8 + @mod",
+              "piercing"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "armor": {
+          "value": null
+        },
+        "hp": {
+          "value": 0,
+          "max": 0,
+          "dt": null,
+          "conditions": ""
+        },
+        "weaponType": "simpleR",
+        "baseItem": "lightcrossbow",
+        "properties": {
+          "lgt": false,
+          "two": true,
+          "amm": true,
+          "hvy": false,
+          "fin": false,
+          "fir": false,
+          "foc": false,
+          "rch": false,
+          "rel": false,
+          "ret": false,
+          "spc": false,
+          "thr": false,
+          "ver": false,
+          "lod": true
+        },
+        "proficient": null
+      },
+      "img": "icons/weapons/crossbows/crossbow-simple-brown.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Light Crossbow"
+        },
+        "plutonium": {
+          "page": "items.html",
+          "source": "PHB",
+          "hash": "light%20crossbow_phb"
+        },
+        "scene-packer": {
+          "hash": "0015aa3407bdd926f43ca9fc98310a56dd20bce9"
+        }
+      },
+      "effects": [],
+      "_id": "QMwmvVI5m2DOepMk",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488080431,
+        "modifiedTime": 1706488289595,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.QMwmvVI5m2DOepMk"
+    },
+    {
+      "name": "Аура мороза",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Мистический мороз, снег и ветер кружатся вокруг вас в ауре с радиусом 10 футов, и пока заклинание не закончится, аура движется вместе с вами, сосредоточившись на вас.</p><p>Когда любое существо, кроме вас, входит в область в первый раз за ход или начинает там свой ход, оно должно совершить спасбросок Телосложения. При провале он получает 2к8 урона холодом, а его скорость снижается на 20 футов. При успехе он получает вдвое меньше урона, а его скорость не снижается.</p><p></p></div><p><strong>На более высоких уровнях</strong>: Когда вы накладываете это заклинание, используя ячейку заклинаний 3-го уровня или выше, существо, провалившее спасбросок, получает дополнительный 1к8 урона холодом, а его скорость снижается на дополнительные 10 футов за каждый уровень заклинания выше 2-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 10,
+          "width": null,
+          "units": "ft",
+          "type": "radius",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "util",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "2d8",
+              "cold"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 2,
+        "school": "con",
+        "components": {
+          "vocal": true,
+          "somatic": false,
+          "material": false,
+          "ritual": false,
+          "concentration": true
+        },
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "level",
+          "formula": "1d8"
+        },
+        "properties": [
+          "vocal",
+          "concentration"
+        ]
+      },
+      "img": "icons/magic/water/snowflake-ice-blue-white.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "aura%20of%20frost_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC",
+          "parentSubclassName": "Order of Arcane Archers",
+          "parentSubclassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "midiProperties": {
+          "magicdam": true,
+          "magiceffect": true,
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "scene-packer": {
+          "hash": "5e2e75414370f5964db4313b5fe461e4e6487f8c"
+        },
+        "dnd5e": {},
+        "enhanced-terrain-layer": {
+          "multiple": null,
+          "elevation": null,
+          "depth": null,
+          "environment": ""
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "AoETargetType": "any",
+          "AoETargetTypeIncludeSelf": true,
+          "autoTarget": "default",
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "effects": [],
+      "_id": "4tuSDfgRhZEZRxrf",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488232583,
+        "modifiedTime": 1707081492242,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.4tuSDfgRhZEZRxrf"
+    },
+    {
+      "name": "Цветной клинок",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Вы вызываете клинок стихии в свободной руке, выбирая один из следующих типов урона: кислота, холод, огонь, электричество, яд или звук. Стихийный клинок выглядит так, как будто он сделан из выбранного элемента, и существует в течение времени действия заклинания. Если вы отпустите клинок, он исчезнет, но вы можете призвать клинок снова бонусным действием, не тратя ячейку заклинания.</p><p>Каждый раз, когда вы должны совершить рукопашную атаку, вы можете вместо этого совершить рукопашную атаку заклинанием элементальным клинком по цели в пределах 10 футов. При попадании цель получает 2к6 + модификатор базовой характеристики урона того типа, который вы выбрали при накладывании этого заклинания. Находясь в вашей руке, ваш стихийный клинок испускает яркий свет в радиусе 10 футов и тусклый свет в радиусе дополнительных 10 футов.</p><p></p></div><p><strong>На более высоких уровнях</strong>: Когда вы накладываете это заклинание, используя ячейку 4-го уровня или выше, урон, причиняемый при попадании, увеличивается на 1к6 за каждые два уровня ячейки выше 2-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "bonus",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "10",
+          "units": "minute"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 0,
+          "width": null,
+          "units": "self",
+          "type": "self",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": null,
+          "units": "self"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "msak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "2d6",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 2,
+        "school": "evo",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": true,
+          "ritual": false,
+          "concentration": true
+        },
+        "materials": {
+          "value": "a charred wooden hilt",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "level",
+          "formula": "1d6"
+        },
+        "properties": [
+          "vocal",
+          "somatic",
+          "material",
+          "concentration"
+        ]
+      },
+      "img": "icons/skills/melee/strike-sword-dagger-runes-yellow.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "chromatic%20blade_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC",
+          "parentSubclassName": "Order of Arcane Archers",
+          "parentSubclassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "midiProperties": {
+          "magicdam": true,
+          "magiceffect": true,
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "scene-packer": {
+          "hash": "dfb41d51acdeda492931e10228d81aca6e638063"
+        },
+        "dnd5e": {},
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "fumbleThreshold": null,
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "effects": [],
+      "_id": "Cx9OYUXmohXOWcXO",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488232812,
+        "modifiedTime": 1707081554672,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.Cx9OYUXmohXOWcXO"
+    },
+    {
+      "name": "Разъедающий снаряд",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Вы призываете копьё из едкой кислоты и совершаете дальнобойную атаку заклинанием по существу или объекту, который вы можете видеть в пределах дальности. При попадании ваша цель получает 4к10 урона кислотой, а её Класс Доспеха уменьшается на 2. Это заклинание не может сделать существо с Классом Доспеха ниже 10.</p><p>Существо может Действием соскоблить кислоту от этого заклинания с цели, вернув свой Класс Доспеха к первоначальному.</p><p></p></div><p><strong>На более высоких уровнях</strong>: Когда вы накладываете это заклинание, используя ячейку 4-го уровня или выше, урон увеличивается на 1к10 и дополнительно снижает Класс Доспеха цели на 1 за каждый уровень ячейки выше 3-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 0,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 90,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "rsak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "4d10",
+              "acid"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 3,
+        "school": "evo",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": true,
+          "ritual": false,
+          "concentration": false
+        },
+        "materials": {
+          "value": "the skin of a poisonous snake",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "level",
+          "formula": "1d10"
+        },
+        "properties": [
+          "vocal",
+          "somatic",
+          "material"
+        ]
+      },
+      "img": "icons/magic/acid/projectile-faceted-glob.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "corrosive%20bolt_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC",
+          "parentSubclassName": "Order of Arcane Archers",
+          "parentSubclassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "midiProperties": {
+          "magicdam": true,
+          "magiceffect": true,
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "scene-packer": {
+          "hash": "b129e5b6f7965fbcff0c11a96dd0e543c979fba6"
+        },
+        "dnd5e": {},
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "fumbleThreshold": null,
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "effects": [],
+      "_id": "NoBw52Yy542bGxje",
+      "folder": null,
+      "sort": 200000,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488239600,
+        "modifiedTime": 1707081644597,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.NoBw52Yy542bGxje"
+    },
+    {
+      "name": "Звуковая волна",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Когда вы с силой хлопаете ладонями, от вас исходит ударная волна громоподобной силы, издающая громовой грохот, слышимый на расстоянии до 500 футов.</p><p>Все существа в 30-футовом конусе совершить спасбросок Телосложения. При провале существо получает 4к8 урона звуком, падает ничком и оглушается на 1 минуту. Существо может повторять свой спасбросок в конце каждого своего хода, оканчивая эффект при успехе. При успехе он получает вдвое меньше урона и не оглушается.</p><p>Существо может повторять этот спасбросок в конце каждого своего хода, оканчивая эффект при успехе.</p><p></p></div><p><strong>На более высоких уровнях</strong>: Когда вы накладываете это заклинание, используя ячейку 4-го уровня или выше, урон увеличивается на 1к8, а конус увеличивается на 5 футов за каждый уровень ячейки выше 3-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 30,
+          "width": null,
+          "units": "ft",
+          "type": "cone",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "util",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "4d8",
+              "thunder"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 3,
+        "school": "con",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": false,
+          "ritual": false,
+          "concentration": false
+        },
+        "materials": {
+          "value": "",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "level",
+          "formula": "1d8"
+        },
+        "properties": [
+          "vocal",
+          "somatic"
+        ]
+      },
+      "img": "icons/magic/air/air-burst-spiral-large-blue.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "sonic%20wave_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC",
+          "parentSubclassName": "Order of Arcane Archers",
+          "parentSubclassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "midiProperties": {
+          "magicdam": true,
+          "magiceffect": true,
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "scene-packer": {
+          "hash": "3fff4a7939f710f04f8342ca6456351adb08e3ee"
+        },
+        "dnd5e": {},
+        "enhanced-terrain-layer": {
+          "multiple": null,
+          "elevation": null,
+          "depth": null,
+          "environment": ""
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "AoETargetType": "any",
+          "AoETargetTypeIncludeSelf": true,
+          "autoTarget": "default",
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "effects": [],
+      "_id": "M3t6TkJ1fzpB1JdB",
+      "folder": null,
+      "sort": 100000,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488239881,
+        "modifiedTime": 1707081598297,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.M3t6TkJ1fzpB1JdB"
+    },
+    {
+      "name": "Проклятое прикосновение",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Вы пытаетесь превратить существо в камень.</p><p>Вы Действием прикасаетесь к существу, заставляя его совершить спасбросок Телосложения. При провале существо опутано, так как его плоть начинает твердеть. В случае успеха ничего не происходит.</p><p>Существо, опутанное этим заклинанием, должно совершать этот спасбросок в конце каждого своего хода. Если оно три раза преуспевает в спасброске от этого заклинания, заклинание оканчивается. Если оно проваливает три спасброска, оно превращается в камень и окаменевает. Успехи и провалы не обязательно должны быть последовательными; следите за обоими, пока существо не провалит или не пройдет три спасброска.</p><p>Если существо физически сломано во время окаменения, оно страдает от этих поломок, если возвращается в исходное состояние.</p><p>Если вы сохраняете концентрацию в течение всей длительности заклинания, существо превращается в камень до тех пор, пока эффект не будет снят.</p><p></p></div><p><strong>На более высоких уровнях:</strong> Когда вы накладываете это заклинание, используя ячейку заклинаний 5-го уровня или выше, количество спасбросков, которые существо должно провалить, прежде чем оно окаменеет, уменьшается на 1 за каждый уровень выше 4-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 0,
+          "width": null,
+          "units": "touch",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": null,
+          "units": "touch"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "util",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 4,
+        "school": "trs",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": true,
+          "ritual": false,
+          "concentration": true
+        },
+        "materials": {
+          "value": "a basilisk scale",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "none",
+          "formula": ""
+        },
+        "properties": [
+          "vocal",
+          "somatic",
+          "material",
+          "concentration"
+        ]
+      },
+      "img": "icons/magic/unholy/strike-beam-blood-red-gray.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "accursed%20touch_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC",
+          "parentSubclassName": "Order of Arcane Archers",
+          "parentSubclassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "midiProperties": {
+          "magicdam": true,
+          "magiceffect": true,
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "scene-packer": {
+          "hash": "b325e7e623c2cf9429f43cb44b3636aa059cb25c"
+        },
+        "dnd5e": {},
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "effects": [
+        {
+          "name": "Restrained",
+          "icon": "icons/magic/movement/abstract-ribbons-red-orange.webp",
+          "changes": [
+            {
+              "key": "StatusEffect",
+              "mode": 0,
+              "value": "Convenient Effect: Restrained",
+              "priority": 4
+            }
+          ],
+          "disabled": false,
+          "duration": {
+            "startTime": null,
+            "seconds": null,
+            "rounds": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null,
+            "combat": null
+          },
+          "origin": null,
+          "tint": null,
+          "transfer": false,
+          "flags": {
+            "plutonium": {
+              "dedupeId": "restrained"
+            }
+          },
+          "_id": "8smjWy2Wf7ntua5e",
+          "description": "",
+          "statuses": [],
+          "_key": "!actors.items.effects!23qtSldn7biCKahB.YKB1XsYnzLNuF9kT.8smjWy2Wf7ntua5e"
+        }
+      ],
+      "_id": "YKB1XsYnzLNuF9kT",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488245114,
+        "modifiedTime": 1707081678226,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.YKB1XsYnzLNuF9kT"
+    },
+    {
+      "name": "Головоруб",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<p>Вы призываете клинок чистой отрицательной энергии в свою пустую руку и совершаете рукопашную атаку заклинанием против существа в пределах дальности, пытаясь обезглавить его. При попадании существо получает рубящий урон, равный 6к8 + модификатор вашей базовой характеристики.</p><p>Если этот урон уменьшает хиты существа до 50 или меньше, вы мгновенно отсекаете одну из его голов по вашему выбору.</p><p>Существо мгновенно умирает, если не может выжить без потерянной головы. Голова существа не удаляется, если оно имеет иммунитет рубящему урону, или если оно не имеет головы, или не нуждается в ней.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 0,
+          "width": null,
+          "units": "touch",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": null,
+          "units": "touch"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "msak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 5,
+        "school": "trs",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": true,
+          "ritual": false,
+          "concentration": false
+        },
+        "materials": {
+          "value": "the finger bone of a necromancer",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "none",
+          "formula": ""
+        },
+        "properties": [
+          "vocal",
+          "somatic",
+          "material"
+        ]
+      },
+      "img": "icons/magic/movement/abstract-ribbons-red-orange.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "vorpal%20blade_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC",
+          "parentSubclassName": "Order of Arcane Archers",
+          "parentSubclassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "midiProperties": {
+          "magicdam": true,
+          "magiceffect": true,
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "scene-packer": {
+          "hash": "f7f58a441f04f531c714a947585dc11f5ec53012"
+        },
+        "dnd5e": {},
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "fumbleThreshold": null,
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "effects": [],
+      "_id": "yaeO34h41BK0RtCI",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488249572,
+        "modifiedTime": 1707081312277,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.yaeO34h41BK0RtCI"
+    },
+    {
+      "name": "Рюкзак",
+      "type": "container",
+      "system": {
+        "description": {
+          "value": "<p>Рюкзак может вмещать один кубический фут или 30 фунтов снаряжения. К внешней стороне рюкзака можно пристегнуть такие предметы, как спальный мешок или моток верёвки.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "PHB",
+          "page": "153",
+          "license": ""
+        },
+        "quantity": 1,
+        "weight": 5,
+        "price": {
+          "value": 2,
+          "denomination": "gp"
+        },
+        "attunement": 0,
+        "equipped": false,
+        "rarity": "",
+        "identified": false,
+        "capacity": {
+          "type": "weight",
+          "value": 30,
+          "weightless": false
+        },
+        "currency": {
+          "cp": 0,
+          "sp": 0,
+          "ep": 0,
+          "gp": 0,
+          "pp": 0
+        },
+        "unidentified": {
+          "description": ""
+        },
+        "container": null,
+        "properties": []
+      },
+      "img": "icons/containers/bags/pack-rounded-leather-brown.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Backpack"
+        },
+        "plutonium": {
+          "page": "items.html",
+          "source": "PHB",
+          "hash": "backpack_phb"
+        },
+        "scene-packer": {
+          "hash": "5cfd7518c53632d500c432f7720afd18f67aa534"
+        },
+        "dnd5e": {}
+      },
+      "effects": [],
+      "_id": "wiU4cVITYAlilgME",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706488257323,
+        "modifiedTime": 1706488257323,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.wiU4cVITYAlilgME"
+    },
+    {
+      "name": "Эзотерический орден",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Вы выбираете один из следующих эзотерических орденов, которые лучше всего представляют магическую и боевую подготовку вашего магуса: эзотерический орден демиургов, мистических лучников, танцоров клинка, затмения, стражей или чароборцев.</p><p>Ваш Эзотерический орден предоставляет вам умения, когда вы вступаете в него на 3-м уровне, и снова, когда вы достигаете 7-го, 15-го и 20-го уровня.</p><h5>Заклинания ордена</h5><p>У каждого Эзотерического ордена есть список заклинаний ордена, которые вы изучаете на уровнях магуса, указанных в описании вашего ордена. Эти заклинания ордена считаются для вас заклинаниями магуса, но они не учитываются при подсчете общего количества известных вам заклинаний магуса.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "_id": "vWf1mzO3Y9UbepP5",
+      "img": "icons/weapons/swords/sword-flanged-lightning.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "e31d84a32fdb3d077226127916221a7aa20f9370"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707060137198,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.vWf1mzO3Y9UbepP5"
+    },
+    {
+      "_id": "zdL0G9UQOxfkzoD1",
+      "name": "Орден Демиургов",
+      "type": "subclass",
+      "img": "icons/magic/earth/explosion-lava-stone-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 225000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "23e54372ee43eda824b1e98292e5c7ecc4f57717"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "arcanists",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086162713,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.zdL0G9UQOxfkzoD1"
+    },
+    {
+      "name": "Орден Мистических Лучников",
+      "type": "subclass",
+      "img": "icons/weapons/bows/shortbow-recurve-yellow.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 750000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "899a4f17d7a58f65f67664cd52060a71b8c8d27f"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "arcane_archers",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "stn5IzftDdJ3FGhN": "Compendium.laaru-dnd5-hw.classfeatures.Item.xNN0JMKqlG4hKVYu",
+                "4EwjRU0QZ55K8UEB": "Compendium.laaru-dnd5-hw.classfeatures.Item.ZdwGlsJNtc7pGFCd",
+                "JEJQWSznTnEMa1eg": "Compendium.laaru-dnd5-hw.classfeatures.Item.5e3RNOJEDKy5gCG0"
+              }
+            },
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "zjk1CtrhnT5sz1FI": "Compendium.laaru-dnd5-hw.classfeatures.Item.ANE5gjojvhNEagzz"
+              }
+            },
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "mJO4dEQb4ooZp86S": "Compendium.laaru-dnd5-hw.spells.Item.31Wl6sI9H1RspwYu",
+                "AVZBVIYYWTNdHO4U": "Compendium.laaru-dnd5-hw.spells.Item.Quw3glddwW6I9X4f"
+              }
+            },
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "if9bepUlh0cM9PoQ": "Compendium.laaru-dnd5-hw.spells.Item.5dN5AZgmsr5KTJ5j",
+                "rFKD32UjvljlqOoI": "Compendium.laaru-dnd5-hw.spells.Item.SbBquXD3ciRsDLsk"
+              }
+            },
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086314493,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "ZqRTaM8lbxGwaZtN",
+      "_key": "!actors.items!23qtSldn7biCKahB.ZqRTaM8lbxGwaZtN"
+    },
+    {
+      "name": "Орден Танцоров Клинка",
+      "type": "subclass",
+      "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 600000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "899a4f17d7a58f65f67664cd52060a71b8c8d27f"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "blade_dancers",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "stn5IzftDdJ3FGhN": "Compendium.laaru-dnd5-hw.classfeatures.Item.xNN0JMKqlG4hKVYu",
+                "4EwjRU0QZ55K8UEB": "Compendium.laaru-dnd5-hw.classfeatures.Item.ZdwGlsJNtc7pGFCd",
+                "JEJQWSznTnEMa1eg": "Compendium.laaru-dnd5-hw.classfeatures.Item.5e3RNOJEDKy5gCG0"
+              }
+            },
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "zjk1CtrhnT5sz1FI": "Compendium.laaru-dnd5-hw.classfeatures.Item.ANE5gjojvhNEagzz"
+              }
+            },
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "mJO4dEQb4ooZp86S": "Compendium.laaru-dnd5-hw.spells.Item.31Wl6sI9H1RspwYu",
+                "AVZBVIYYWTNdHO4U": "Compendium.laaru-dnd5-hw.spells.Item.Quw3glddwW6I9X4f"
+              }
+            },
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "if9bepUlh0cM9PoQ": "Compendium.laaru-dnd5-hw.spells.Item.5dN5AZgmsr5KTJ5j",
+                "rFKD32UjvljlqOoI": "Compendium.laaru-dnd5-hw.spells.Item.SbBquXD3ciRsDLsk"
+              }
+            },
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "SmsYrOXlchJYCaGD",
+      "_key": "!actors.items!23qtSldn7biCKahB.SmsYrOXlchJYCaGD"
+    },
+    {
+      "name": "Орден Полумрака",
+      "type": "subclass",
+      "img": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 700000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "899a4f17d7a58f65f67664cd52060a71b8c8d27f"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "shades",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "stn5IzftDdJ3FGhN": "Compendium.laaru-dnd5-hw.classfeatures.Item.xNN0JMKqlG4hKVYu",
+                "4EwjRU0QZ55K8UEB": "Compendium.laaru-dnd5-hw.classfeatures.Item.ZdwGlsJNtc7pGFCd",
+                "JEJQWSznTnEMa1eg": "Compendium.laaru-dnd5-hw.classfeatures.Item.5e3RNOJEDKy5gCG0"
+              }
+            },
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "zjk1CtrhnT5sz1FI": "Compendium.laaru-dnd5-hw.classfeatures.Item.ANE5gjojvhNEagzz"
+              }
+            },
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "mJO4dEQb4ooZp86S": "Compendium.laaru-dnd5-hw.spells.Item.31Wl6sI9H1RspwYu",
+                "AVZBVIYYWTNdHO4U": "Compendium.laaru-dnd5-hw.spells.Item.Quw3glddwW6I9X4f"
+              }
+            },
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "if9bepUlh0cM9PoQ": "Compendium.laaru-dnd5-hw.spells.Item.5dN5AZgmsr5KTJ5j",
+                "rFKD32UjvljlqOoI": "Compendium.laaru-dnd5-hw.spells.Item.SbBquXD3ciRsDLsk"
+              }
+            },
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "mEd2F10k5IQthF0I",
+      "_key": "!actors.items!23qtSldn7biCKahB.mEd2F10k5IQthF0I"
+    },
+    {
+      "name": "Орден Чешуи",
+      "type": "subclass",
+      "img": "icons/commodities/leather/scales-white.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1000000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "899a4f17d7a58f65f67664cd52060a71b8c8d27f"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "scales",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "stn5IzftDdJ3FGhN": "Compendium.laaru-dnd5-hw.classfeatures.Item.xNN0JMKqlG4hKVYu",
+                "4EwjRU0QZ55K8UEB": "Compendium.laaru-dnd5-hw.classfeatures.Item.ZdwGlsJNtc7pGFCd",
+                "JEJQWSznTnEMa1eg": "Compendium.laaru-dnd5-hw.classfeatures.Item.5e3RNOJEDKy5gCG0"
+              }
+            },
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "zjk1CtrhnT5sz1FI": "Compendium.laaru-dnd5-hw.classfeatures.Item.ANE5gjojvhNEagzz"
+              }
+            },
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "mJO4dEQb4ooZp86S": "Compendium.laaru-dnd5-hw.spells.Item.31Wl6sI9H1RspwYu",
+                "AVZBVIYYWTNdHO4U": "Compendium.laaru-dnd5-hw.spells.Item.Quw3glddwW6I9X4f"
+              }
+            },
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "if9bepUlh0cM9PoQ": "Compendium.laaru-dnd5-hw.spells.Item.5dN5AZgmsr5KTJ5j",
+                "rFKD32UjvljlqOoI": "Compendium.laaru-dnd5-hw.spells.Item.SbBquXD3ciRsDLsk"
+              }
+            },
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "hBIhgHFSE6qe5KqP",
+      "_key": "!actors.items!23qtSldn7biCKahB.hBIhgHFSE6qe5KqP"
+    },
+    {
+      "name": "Орден Стражей",
+      "type": "subclass",
+      "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-teal-purple.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 800000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "899a4f17d7a58f65f67664cd52060a71b8c8d27f"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "sentinels",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "stn5IzftDdJ3FGhN": "Compendium.laaru-dnd5-hw.classfeatures.Item.xNN0JMKqlG4hKVYu",
+                "4EwjRU0QZ55K8UEB": "Compendium.laaru-dnd5-hw.classfeatures.Item.ZdwGlsJNtc7pGFCd",
+                "JEJQWSznTnEMa1eg": "Compendium.laaru-dnd5-hw.classfeatures.Item.5e3RNOJEDKy5gCG0"
+              }
+            },
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "zjk1CtrhnT5sz1FI": "Compendium.laaru-dnd5-hw.classfeatures.Item.ANE5gjojvhNEagzz"
+              }
+            },
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "mJO4dEQb4ooZp86S": "Compendium.laaru-dnd5-hw.spells.Item.31Wl6sI9H1RspwYu",
+                "AVZBVIYYWTNdHO4U": "Compendium.laaru-dnd5-hw.spells.Item.Quw3glddwW6I9X4f"
+              }
+            },
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "if9bepUlh0cM9PoQ": "Compendium.laaru-dnd5-hw.spells.Item.5dN5AZgmsr5KTJ5j",
+                "rFKD32UjvljlqOoI": "Compendium.laaru-dnd5-hw.spells.Item.SbBquXD3ciRsDLsk"
+              }
+            },
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "mOE9Rhd79bAFpjLk",
+      "_key": "!actors.items!23qtSldn7biCKahB.mOE9Rhd79bAFpjLk"
+    },
+    {
+      "name": "Орден Чароборцев",
+      "type": "subclass",
+      "img": "icons/magic/unholy/hand-light-pink.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 900000,
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.laaru-dnd5-hw.subclasses.Item.sZ86mbX8D5PfYuhl"
+        },
+        "scene-packer": {
+          "hash": "899a4f17d7a58f65f67664cd52060a71b8c8d27f"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "<table style=\"width:100%;height:79px\"><thead style=\"text-shadow:1px 1px var(--color-shadow-dark);border-bottom:1px solid var(--color-border-dark)\"><tr style=\"height:17px\"><th style=\"width:42.5511px;height:17px\">Уровень</th><th style=\"height:17px;width:490.463px\">Особенности</th></tr></thead><tbody><tr style=\"height:11px\"><td style=\"text-align:center;height:11px;width:42.5511px\">3-й</td><td style=\"height:11px;width:490.463px\"><p>@Compendium[laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0]{Заклинания клятвы верности},<br />@Compendium[laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd]{Проведение энергии: Изгнание нечистых},<br />@Compendium[laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu]{Проведение энергии: Священное оружие}</p></td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">7-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.M2DxVsgLeZgXOznT]{Аура верности}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">15-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ZHJyYrqMYSLub4RY]{Очищение духа}</td></tr><tr style=\"height:17px\"><td style=\"text-align:center;width:42.5511px;height:17px\">20-й</td><td style=\"width:490.463px;height:17px\">@Compendium[laaru-dnd5-hw.classfeatures.ANE5gjojvhNEagzz]{Священный нимб}</td></tr></tbody></table>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "PHB pg. 85"
+        },
+        "identifier": "spellbreakers",
+        "classIdentifier": "magus",
+        "advancement": [
+          {
+            "_id": "x139gm4ohldqu68j",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [
+                "Compendium.laaru-dnd5-hw.classfeatures.xNN0JMKqlG4hKVYu",
+                "Compendium.laaru-dnd5-hw.classfeatures.ZdwGlsJNtc7pGFCd",
+                "Compendium.laaru-dnd5-hw.classfeatures.5e3RNOJEDKy5gCG0"
+              ],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "stn5IzftDdJ3FGhN": "Compendium.laaru-dnd5-hw.classfeatures.Item.xNN0JMKqlG4hKVYu",
+                "4EwjRU0QZ55K8UEB": "Compendium.laaru-dnd5-hw.classfeatures.Item.ZdwGlsJNtc7pGFCd",
+                "JEJQWSznTnEMa1eg": "Compendium.laaru-dnd5-hw.classfeatures.Item.5e3RNOJEDKy5gCG0"
+              }
+            },
+            "level": 3,
+            "title": "1. Особенности",
+            "icon": null
+          },
+          {
+            "_id": "enzzft6q7timpcg1",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 7,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "lnfks5j00ywstged",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {},
+            "level": 15,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "5a99kkfabklcl06a",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": false,
+              "spell": null
+            },
+            "value": {
+              "added": {
+                "zjk1CtrhnT5sz1FI": "Compendium.laaru-dnd5-hw.classfeatures.Item.ANE5gjojvhNEagzz"
+              }
+            },
+            "level": 20,
+            "title": "Особенность",
+            "icon": null
+          },
+          {
+            "_id": "by99frhlgaoqmwba",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "mJO4dEQb4ooZp86S": "Compendium.laaru-dnd5-hw.spells.Item.31Wl6sI9H1RspwYu",
+                "AVZBVIYYWTNdHO4U": "Compendium.laaru-dnd5-hw.spells.Item.Quw3glddwW6I9X4f"
+              }
+            },
+            "level": 3,
+            "title": "2. Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "mgq5136ezjfr3j9y",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {
+              "added": {
+                "if9bepUlh0cM9PoQ": "Compendium.laaru-dnd5-hw.spells.Item.5dN5AZgmsr5KTJ5j",
+                "rFKD32UjvljlqOoI": "Compendium.laaru-dnd5-hw.spells.Item.SbBquXD3ciRsDLsk"
+              }
+            },
+            "level": 5,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "1sextm3me8ijnbn6",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 9,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "tqv9l23c549a4hk7",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 13,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          },
+          {
+            "_id": "0zlcxy4kmj8nzdcz",
+            "type": "ItemGrant",
+            "configuration": {
+              "items": [],
+              "optional": true,
+              "spell": {
+                "ability": "cha",
+                "preparation": "always",
+                "uses": {
+                  "max": "",
+                  "per": ""
+                }
+              }
+            },
+            "value": {},
+            "level": 17,
+            "title": "Заклинания клятвы верности",
+            "icon": null
+          }
+        ],
+        "spellcasting": {
+          "progression": "none",
+          "ability": ""
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1706898736145,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "trA7uSs3fWdILiGk",
+      "_key": "!actors.items!23qtSldn7biCKahB.trA7uSs3fWdILiGk"
+    },
+    {
+      "name": "Мистическое копьё",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Вы призываете в руку копьё из чистой магической энергии и совершаете дальнобойную атаку заклинанием по существу, которое видите в пределах дальности. При попадании цель получает 5к4 урона силовым полем.</p><p></p></div><p><strong>На более высоких уровнях</strong>: Когда вы накладываете это заклинание, используя ячейку 2-го уровня или выше, урон увеличивается на 2к4 за каждый уровень ячейки выше 1-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 0,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": 90,
+          "long": null,
+          "units": "ft"
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "rsak",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "5d4",
+              "force"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 1,
+        "school": "evo",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": true,
+          "ritual": false,
+          "concentration": false
+        },
+        "materials": {
+          "value": "a clear 1-inch crystal",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "level",
+          "formula": "2d4"
+        }
+      },
+      "img": "icons/weapons/polearms/spear-flared-bronze-teal.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "arcane%20lance_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "scene-packer": {
+          "hash": "7f402e5fa6cfe754ec88f5182b818355702fc91a"
+        },
+        "core": {
+          "sourceId": "Actor.au9hVGNi8IllDLV6.Item.ZS9PONpBwNyjlgLp"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "fumbleThreshold": null,
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        }
+      },
+      "effects": [],
+      "_id": "Cwyd2ReN1c3CVfZ0",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707076562357,
+        "modifiedTime": 1707081421638,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.Cwyd2ReN1c3CVfZ0"
+    },
+    {
+      "name": "Поток",
+      "type": "spell",
+      "system": {
+        "description": {
+          "value": "<div><p>Струя стихийной воды вырывается из вас линией длиной 30 футов и шириной 5 футов в выбранном вами направлении, заставляя каждое существо в этой области совершить спасбросок Силы. При провале существо получает 1к12 урона холодом, отбрасывается на 10 футов по прямой и падает ничком.</p><p>Любое существо размером Огромное или больше, совершает этот спасбросок с преимуществом.</p><p></p></div><p><strong>На более высоких уровнях</strong>: Когда вы накладываете это заклинание, используя ячейку 2-го уровня или выше, урон увеличивается на 1к12, и оно отбрасывает существ на дополнительные 10 футов за каждый уровень ячейки выше 1-го.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "",
+          "book": "LLMC",
+          "page": "",
+          "license": ""
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "inst"
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": 30,
+          "width": null,
+          "units": "ft",
+          "type": "line",
+          "prompt": true
+        },
+        "range": {
+          "value": 0,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": "int",
+        "actionType": "util",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "1d12",
+              "cold"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "int"
+        },
+        "level": 1,
+        "school": "evo",
+        "components": {
+          "vocal": true,
+          "somatic": true,
+          "material": true,
+          "ritual": false,
+          "concentration": false
+        },
+        "materials": {
+          "value": "a mirror",
+          "consumed": false,
+          "cost": 0,
+          "supply": 0
+        },
+        "preparation": {
+          "mode": "prepared",
+          "prepared": false
+        },
+        "scaling": {
+          "mode": "level",
+          "formula": "1d12"
+        }
+      },
+      "img": "icons/magic/water/wave-water-blue.webp",
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "plutonium": {
+          "page": "spells.html",
+          "source": "LLMC",
+          "hash": "torrent_llmc",
+          "propDroppable": "spell",
+          "parentClassName": "Magus",
+          "parentClassSource": "LLMC"
+        },
+        "tidy5e-sheet": {
+          "parentClass": "custom"
+        },
+        "scene-packer": {
+          "hash": "9beb15f1c0c69ee3cdbad32bddf38b48cb5bf0f0"
+        },
+        "core": {
+          "sourceId": "Actor.au9hVGNi8IllDLV6.Item.JKbtUe72QAIJsFOs"
+        },
+        "enhanced-terrain-layer": {
+          "multiple": null,
+          "elevation": null,
+          "depth": null,
+          "environment": ""
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midi-qol": {
+          "AoETargetType": "any",
+          "AoETargetTypeIncludeSelf": true,
+          "autoTarget": "default",
+          "removeAttackDamageButtons": "default",
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        }
+      },
+      "effects": [],
+      "_id": "Ryo6nnC7i8YD8apd",
+      "folder": null,
+      "sort": 0,
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707076562506,
+        "modifiedTime": 1707081463407,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.Ryo6nnC7i8YD8apd"
+    },
+    {
+      "name": "Оружейная демиурга",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Вы наполняете свою «Мистическую оружейную» чем-то большим, чем просто военным вооружением. Вы можете помещать зелья, свитки, палочки, жезлы, посохи и чудесные предметы в свою «Мистическую оружейную».</p><p>Более того, общее количество объектов, которые вы имеете в своей «Мистической оружейной», увеличивается на количество, равное вашему модификатору Интеллект (минимум 1), но дополнительные объекты должны быть зельями, свитками, палочками, жезлами, посохами или чудесными предметами.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "_id": "8TJv87ff8nXj1fla",
+      "img": "icons/magic/earth/explosion-lava-stone-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "e31d84a32fdb3d077226127916221a7aa20f9370"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086151685,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!23qtSldn7biCKahB.8TJv87ff8nXj1fla"
+    },
+    {
+      "name": "Ученик демиурга",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Когда вы присоединяетесь к этому ордену, вы получаете расширенные знания тайной магии. Вы получаете следующие преимущества:</p><ul><li>Вы изучаете два заговора по вашему выбору из списка заклинаний волшебника. Они считаются для вас заклинаниями магуса, а Интеллект — является вашей базовой характеристикой для этих заклинаний, но они не учитываются в общем количестве известных вам заклинаний.</li><li>В конце каждого продолжительного отдыха вы можете заменить одно известное вам заклинание магуса другим заклинанием магуса по вашему выбору.</li><li>Вы получаете возможность сотворить любое известное вам заклинание магуса как ритуал, если это заклинание имеет метку «ритуал».</li></ul>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/magic/earth/explosion-lava-stone-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 350000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "4c0adb41bb18a878f735eece595f78ffcade015b"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086158212,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "Y4Twouh5PqMXXLC7",
+      "_key": "!actors.items!23qtSldn7biCKahB.Y4Twouh5PqMXXLC7"
+    },
+    {
+      "name": "Эзотерическое восстановление",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p><span style=\"font-family:'Open Sans', sans-serif\">Когда вы заканчиваете <a href=\"https://ttg.club/screens/short_rest\" style=\"scrollbar-color:var(--background-color-thumb) var(--hover);scrollbar-width:thin;box-sizing:border-box;outline:none;appearance:none;background-color:transparent;color:var(--link-color);text-decoration:none;font-weight:400\">короткий отдых</a>, вы можете восстановить одну израсходованную ячейку заклинаний по вашему выбору. Вы не можете использовать это умение, чтобы восстановить ячейку заклинания выше 3-го уровня.</span></p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/magic/earth/explosion-lava-stone-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "756bd6d04e8617de02f558922319dac1cd051031"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086188106,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "RaovmkjzSYyLp9vP",
+      "_key": "!actors.items!23qtSldn7biCKahB.RaovmkjzSYyLp9vP"
+    },
+    {
+      "name": "Астральный шаг",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Вы можете направить остаточную энергию заклинаний, чтобы проскользнуть через астральный план. Когда вы Действием накладываете заклинание магуса 1-го уровня или выше, включая любое заклинание, которое вы накладываете частью «Зачарованного удара», вы можете мгновенно телепортироваться на расстояние до 30 футов в свободное пространство по вашему выбору, которое вы можете видеть.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/magic/earth/explosion-lava-stone-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "915062200a787dc8b099fc1ba9a77ada15dd341a"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086214901,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "jMBo2QD4VINLf8Gi",
+      "_key": "!actors.items!23qtSldn7biCKahB.jMBo2QD4VINLf8Gi"
+    },
+    {
+      "name": "Великий демиург",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Вы являетесь одним из самых высокопоставленных членов ордена демиургов и владеете магией, которая может соперничать со всеми, кроме самых могущественных, архимагами. Вы изучаете одно заклинание волшебника 6-го и одно 7-го уровня по вашему выбору. Они считаются для вас заклинаниями магуса, а Интеллект является для них вашей базовой характеристикой.</p><p>Вы можете наложить каждое заклинание один раз, не тратя ячейку заклинаний, и вы восстанавливаете все использованные заклинания от этого умения, когда закончите продолжительный отдых.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/magic/earth/explosion-lava-stone-green.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "c7a1a5624c50893bb5c3621a3b88d76ab93ca8e9"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086242987,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "CSIUxOaWCB3LVVse",
+      "_key": "!actors.items!23qtSldn7biCKahB.CSIUxOaWCB3LVVse"
+    },
+    {
+      "name": "Танец клинков",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Когда вы присоединяетесь к этому ордену, вы изучаете его фирменную технику — «Танец Клинков». Бонусным действием, если вы не носите тяжёлые доспехи или не вооружены тяжёлым оружием, вы можете начать свой «Танец Клинков». Ваш «Танец Клинков» длится до 1 минуты и даёт вам следующие преимущества:</p><ul><li>Ваша скорость передвижения увеличивается на 10 футов.</li><li>Вы получаете бонус +1 к вашему Классу Доспеха.</li><li>Один раз за ход, когда вы бросаете урон от атаки или заклинания, вы можете дважды бросить урон и выбрать более высокий результат.</li><li>Вы совершаете с преимуществом проверки Акробатики и Атлетики.</li></ul><p>Ваш Танец заканчивается раньше, если вы окажетесь недееспособны, если вы надели тяжёлые доспехи или тяжёлое оружие или вы прекратили его бонусным действием. После того, как вы используете это умение, вы должны закончить короткий или продолжительный отдых, прежде чем сможете использовать его снова. Если у вас не осталось применений, вы можете потратить ячейку заклинаний 1-го уровня или выше, чтобы использовать его снова.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "bonus",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "e4c53613a6c098a3fa008b918ff31e673c22c4a3"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086466692,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "R6BoONtC38zVVE0v",
+      "_key": "!actors.items!23qtSldn7biCKahB.R6BoONtC38zVVE0v"
+    },
+    {
+      "name": "Плавные шаги",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Уникальное сочетание тайной магии и гибких боевых навыков вашего ордена отточило ваши рефлексы. Вы получаете владение спасбросками Ловкости и добавляете свой бонус мастерства к броскам инициативы.</p><p>Кроме того, ваш бонус к Классу Доспехов от «Танца Клинков» становится +2.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "a1826aefac7ccb78e902c0134f590594c82adf12"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086667214,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "YwEIC0n7EE2Q6daj",
+      "_key": "!actors.items!23qtSldn7biCKahB.YwEIC0n7EE2Q6daj"
+    },
+    {
+      "name": "Увёртливость",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Вы двигаетесь с почти сверхъестественной скоростью. Если вы подвергаетесь эффекту, который позволяет вам совершить спасбросок Ловкости, чтобы получить только половину урона, вы не получите никакого урона, если спасбросок в случае успеха, и только половину урона, в случае провала.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "e53a6c3a8080f895eb87b04ce67961c968bd7caf"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086696911,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "dBlVNTZJDM792kN6",
+      "_key": "!actors.items!23qtSldn7biCKahB.dBlVNTZJDM792kN6"
+    },
+    {
+      "name": "Железная эгида",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Магия вашего «Танца клинков» ещё больше усиливает вашу «Эгиду». Когда ваш «Танец клинков» активен, вы можете использовать «Эгиду» всякий раз, когда получаете урон от видимого источника.</p><p>Кроме того, когда вы используете «Эгиду» во время действия «Танца клинков», вы можете дважды бросить кости и использовать самый высокий результат.</p><p>Наконец, ваш бонус к Классу Доспехов «Танца клинков» становится +3.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "879d30d8fc399ab5c7d0db99fa3db0a0d2a66c09"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086726909,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "wmti1jpyvfRY9I2H",
+      "_key": "!actors.items!23qtSldn7biCKahB.wmti1jpyvfRY9I2H"
+    },
+    {
+      "name": "Мастер клинков",
+      "type": "feat",
+      "system": {
+        "description": {
+          "value": "<p>Вы достигли вершины своего ордена и получили звание Мастера Клинков, подтверждающее ваше мастерство в «Танце Клинков». Когда вы бросаете инициативу, пока вы не захвачены врасплох, вы можете начать свой «Танец Клинков», не тратя использований умения или ячейки заклинаний. Кроме того, когда вы выполняете действие Атака во время «Танца Клинков», вы совершаете дополнительную атаку как часть этого действия.</p>",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {},
+        "activation": {
+          "type": "",
+          "cost": null,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": null,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": null,
+          "amount": null,
+          "scale": false
+        },
+        "ability": null,
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "",
+          "dc": null,
+          "scaling": "spell"
+        },
+        "type": {
+          "value": "",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "img": "icons/skills/melee/weapons-crossed-swords-teal.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "ownership": {
+        "default": 0,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "flags": {
+        "scene-packer": {
+          "hash": "068a43e237f9608621afbea47fc91584501adcbd"
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        },
+        "midiProperties": {
+          "confirmTargets": "default",
+          "autoFailFriendly": false,
+          "autoSaveFriendly": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false
+        },
+        "midi-qol": {
+          "effectActivation": false,
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "core": {
+          "sourceId": "Actor.23qtSldn7biCKahB.Item.8TJv87ff8nXj1fla"
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1707086044922,
+        "modifiedTime": 1707086763352,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "ZPknSOyJMm79Tefk",
+      "_key": "!actors.items!23qtSldn7biCKahB.ZPknSOyJMm79Tefk"
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "Pjz5fak4ROQCts3S": 3
+  },
+  "flags": {
+    "scene-packer": {
+      "hash": "e6686ea8ba69aad595a9c550b7b67c5af2b7d105"
+    },
+    "tidy5e-sheet": {
+      "maxPreparedSpells": null,
+      "gender": "",
+      "age": "",
+      "height": "",
+      "weight": "",
+      "eyes": "",
+      "skin": "",
+      "hair": "",
+      "notes1": {
+        "name": ""
+      },
+      "notes2": {
+        "name": ""
+      },
+      "notes3": {
+        "name": ""
+      },
+      "notes4": {
+        "name": ""
+      },
+      "allow-edit": true,
+      "spell-search": "",
+      "feat-search": ""
+    },
+    "midi-qol": {
+      "concentration-damage": 0,
+      "actions": {
+        "action": false,
+        "bonus": false,
+        "reaction": false
+      }
+    },
+    "combatbooster": {
+      "recentItems": [
+        "YIwGuhj6vExfGe5y",
+        "aEUVYM04B75xnObu",
+        "JsUJEZ6e22WJTBdp"
+      ]
+    }
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.1",
+    "coreVersion": "11.315",
+    "createdTime": 1705967772344,
+    "modifiedTime": 1707131344639,
+    "lastModifiedBy": "Pjz5fak4ROQCts3S"
+  },
+  "_key": "!actors!23qtSldn7biCKahB"
+}

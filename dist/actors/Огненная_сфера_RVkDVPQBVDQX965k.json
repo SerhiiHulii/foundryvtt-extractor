@@ -1,0 +1,1239 @@
+{
+  "name": "Огненная сфера",
+  "type": "npc",
+  "img": "modules/jb2a_patreon/Library/2nd_Level/Flaming_Sphere/FlamingSphere_01_Orange_Thumb.webp",
+  "items": [
+    {
+      "_id": "xVzXEcktIHrbH7I6",
+      "name": "Аура сферы 2й круг",
+      "type": "feat",
+      "img": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+      "effects": [
+        {
+          "name": "Аура сферы 2й круг",
+          "icon": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+          "origin": "Actor.ApwAgzdvkXmIeUW2.Item.9vZLtGoZDbC1dHHD",
+          "duration": {
+            "rounds": 10,
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "transfer": false,
+          "disabled": false,
+          "_id": "F1b4ptb50eMLXX3e",
+          "changes": [
+            {
+              "key": "flags.midi-qol.OverTime",
+              "mode": 5,
+              "value": "turn=end,damageRoll=2d6,damageType=fire,\nsaveDC=@attributes.spelldc,saveAbility=dex,\nsaveDamage=halfdamage,saveRemove=false,\nlabel=Аура",
+              "priority": 20
+            }
+          ],
+          "description": "",
+          "statuses": [],
+          "flags": {
+            "times-up": {
+              "isPassive": false
+            },
+            "dae": {
+              "disableIncapacitated": false,
+              "selfTarget": false,
+              "selfTargetAlways": false,
+              "dontApply": false,
+              "stackable": "noneName",
+              "showIcon": false,
+              "durationExpression": "",
+              "macroRepeat": "none",
+              "specialDuration": []
+            },
+            "ActiveAuras": {
+              "isAura": true,
+              "aura": "All",
+              "nameOverride": "",
+              "radius": "7",
+              "alignment": "",
+              "type": "",
+              "customCheck": "",
+              "ignoreSelf": true,
+              "height": false,
+              "hidden": false,
+              "displayTemp": true,
+              "hostile": false,
+              "onlyOnce": false,
+              "wallsBlock": "false"
+            }
+          },
+          "tint": null,
+          "_key": "!actors.items.effects!RVkDVPQBVDQX965k.xVzXEcktIHrbH7I6.F1b4ptb50eMLXX3e"
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "midi-qol": {
+          "effectActivation": false,
+          "removeAttackDamageButtons": "default",
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "midiProperties": {
+          "nodam": false,
+          "fulldam": false,
+          "halfdam": false,
+          "autoFailFriendly": false,
+          "autoSaveFriendly": true,
+          "rollOther": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false,
+          "confirmTargets": "never",
+          "saveDamage": "default",
+          "bonusSaveDamage": "default"
+        },
+        "enhanced-terrain-layer": {
+          "multiple": null,
+          "elevation": null,
+          "depth": null,
+          "environment": ""
+        },
+        "core": {
+          "sourceId": "Actor.UrfNstRaYIge4y9j.Item.KPLgrFtZvwlFaWpA"
+        },
+        "scene-packer": {
+          "hash": "797f0f6ae57af3df2587b65b39a60bcb678dbc64"
+        },
+        "tidy5e-sheet": {
+          "favorite": true
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "TCE"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "self",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "wis",
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "2d6",
+              "fire"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "dex",
+          "dc": 16,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "DVXRipUnLkiAw93C": 3,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1702294272921,
+        "modifiedTime": 1710438723354,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_key": "!actors.items!RVkDVPQBVDQX965k.xVzXEcktIHrbH7I6"
+    },
+    {
+      "name": "Аура сферы 3й круг",
+      "type": "feat",
+      "img": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+      "effects": [
+        {
+          "name": "Аура сферы 3й круг",
+          "icon": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+          "origin": "Actor.ApwAgzdvkXmIeUW2.Item.9vZLtGoZDbC1dHHD",
+          "duration": {
+            "rounds": 10,
+            "startTime": null,
+            "seconds": null,
+            "combat": null,
+            "turns": null,
+            "startRound": null,
+            "startTurn": null
+          },
+          "transfer": false,
+          "disabled": false,
+          "_id": "F1b4ptb50eMLXX3e",
+          "changes": [
+            {
+              "key": "flags.midi-qol.OverTime",
+              "mode": 5,
+              "value": "turn=end,damageRoll=3d6,damageType=fire,\nsaveDC=@attributes.spelldc,saveAbility=dex,\nsaveDamage=halfdamage,saveRemove=false,\nlabel=Аура",
+              "priority": 20
+            }
+          ],
+          "description": "",
+          "statuses": [],
+          "flags": {
+            "times-up": {
+              "isPassive": false
+            },
+            "dae": {
+              "disableIncapacitated": false,
+              "selfTarget": false,
+              "selfTargetAlways": false,
+              "dontApply": false,
+              "stackable": "noneName",
+              "showIcon": false,
+              "durationExpression": "",
+              "macroRepeat": "none",
+              "specialDuration": []
+            },
+            "ActiveAuras": {
+              "isAura": true,
+              "aura": "All",
+              "nameOverride": "",
+              "radius": "7",
+              "alignment": "",
+              "type": "",
+              "customCheck": "",
+              "ignoreSelf": true,
+              "height": false,
+              "hidden": false,
+              "displayTemp": true,
+              "hostile": false,
+              "onlyOnce": false,
+              "wallsBlock": "false"
+            }
+          },
+          "tint": null,
+          "_key": "!actors.items.effects!RVkDVPQBVDQX965k.LgVSX9pbdshYnZPP.F1b4ptb50eMLXX3e"
+        }
+      ],
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "midi-qol": {
+          "effectActivation": false,
+          "removeAttackDamageButtons": "default",
+          "itemCondition": "",
+          "reactionCondition": "",
+          "otherCondition": "",
+          "effectCondition": ""
+        },
+        "midiProperties": {
+          "nodam": false,
+          "fulldam": false,
+          "halfdam": false,
+          "autoFailFriendly": false,
+          "autoSaveFriendly": true,
+          "rollOther": false,
+          "critOther": false,
+          "offHandWeapon": false,
+          "magicdam": false,
+          "magiceffect": false,
+          "concentration": false,
+          "noConcentrationCheck": false,
+          "toggleEffect": false,
+          "ignoreTotalCover": false,
+          "confirmTargets": "never",
+          "saveDamage": "default",
+          "bonusSaveDamage": "default"
+        },
+        "enhanced-terrain-layer": {
+          "multiple": null,
+          "elevation": null,
+          "depth": null,
+          "environment": ""
+        },
+        "core": {
+          "sourceId": "Actor.UrfNstRaYIge4y9j.Item.KPLgrFtZvwlFaWpA"
+        },
+        "scene-packer": {
+          "hash": "4388bc262fe41507afd656245f9569bdc0f7c8ab"
+        },
+        "tidy5e-sheet": {
+          "favorite": true
+        },
+        "LocknKey": {
+          "IDKeysFlag": "",
+          "RemoveKeyonUseFlag": false,
+          "LPFormulaFlag": "",
+          "LPFormulaOverrideFlag": false,
+          "LBFormulaFlag": "",
+          "LBFormulaOverrideFlag": false,
+          "ReplacementItemFlag": ""
+        }
+      },
+      "system": {
+        "description": {
+          "value": "",
+          "chat": "",
+          "unidentified": ""
+        },
+        "source": {
+          "custom": "TCE"
+        },
+        "activation": {
+          "type": "action",
+          "cost": 1,
+          "condition": ""
+        },
+        "duration": {
+          "value": "",
+          "units": ""
+        },
+        "cover": null,
+        "crewed": false,
+        "target": {
+          "value": null,
+          "width": null,
+          "units": "",
+          "type": "self",
+          "prompt": true
+        },
+        "range": {
+          "value": null,
+          "long": null,
+          "units": ""
+        },
+        "uses": {
+          "value": 0,
+          "max": "",
+          "per": null,
+          "recovery": "",
+          "prompt": true
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "scale": false
+        },
+        "ability": "wis",
+        "actionType": "",
+        "attackBonus": "",
+        "chatFlavor": "",
+        "critical": {
+          "threshold": null,
+          "damage": ""
+        },
+        "damage": {
+          "parts": [
+            [
+              "2d6",
+              "fire"
+            ]
+          ],
+          "versatile": ""
+        },
+        "formula": "",
+        "save": {
+          "ability": "dex",
+          "dc": 16,
+          "scaling": "flat"
+        },
+        "type": {
+          "value": "monster",
+          "subtype": ""
+        },
+        "requirements": "",
+        "recharge": {
+          "value": null,
+          "charged": false
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "5xzZmOc0eskDU5fw": 3,
+        "DVXRipUnLkiAw93C": 3,
+        "Pjz5fak4ROQCts3S": 3
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "11.315",
+        "createdTime": 1702294272921,
+        "modifiedTime": 1710438721404,
+        "lastModifiedBy": "Pjz5fak4ROQCts3S"
+      },
+      "_id": "LgVSX9pbdshYnZPP",
+      "_key": "!actors.items!RVkDVPQBVDQX965k.LgVSX9pbdshYnZPP"
+    }
+  ],
+  "effects": [
+    {
+      "_id": "xUlLqhhMywIBP7Ya",
+      "name": "Аура сферы 2й круг",
+      "changes": [
+        {
+          "key": "flags.midi-qol.OverTime",
+          "value": "turn=end,damageRoll=2d6,damageType=fire,\nsaveDC=10,saveAbility=dex,\nsaveDamage=halfdamage,saveRemove=false,\nlabel=Аура",
+          "mode": 5,
+          "priority": 20
+        }
+      ],
+      "disabled": false,
+      "duration": {
+        "startTime": 1704328099,
+        "seconds": null,
+        "combat": null,
+        "rounds": 10,
+        "turns": null,
+        "startRound": 4,
+        "startTurn": 4
+      },
+      "description": "",
+      "icon": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+      "origin": "Actor.RVkDVPQBVDQX965k.Item.xVzXEcktIHrbH7I6",
+      "tint": null,
+      "transfer": false,
+      "statuses": [],
+      "flags": {
+        "times-up": {
+          "isPassive": false
+        },
+        "dae": {
+          "disableIncapacitated": false,
+          "selfTarget": false,
+          "selfTargetAlways": false,
+          "dontApply": false,
+          "stackable": "noneName",
+          "showIcon": false,
+          "durationExpression": "",
+          "macroRepeat": "none",
+          "specialDuration": [],
+          "itemData": {
+            "_id": "xVzXEcktIHrbH7I6",
+            "name": "Аура сферы 2й круг",
+            "type": "feat",
+            "img": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+            "system": {
+              "description": {
+                "value": "",
+                "chat": "",
+                "unidentified": ""
+              },
+              "source": {
+                "custom": "TCE"
+              },
+              "activation": {
+                "type": "action",
+                "cost": 1,
+                "condition": ""
+              },
+              "duration": {
+                "value": "",
+                "units": ""
+              },
+              "cover": null,
+              "crewed": false,
+              "target": {
+                "value": null,
+                "width": null,
+                "units": null,
+                "type": "self",
+                "prompt": true
+              },
+              "range": {
+                "value": null,
+                "long": null,
+                "units": null
+              },
+              "uses": {
+                "value": 0,
+                "max": "",
+                "per": null,
+                "recovery": "",
+                "prompt": true
+              },
+              "consume": {
+                "type": "",
+                "target": "",
+                "amount": null,
+                "scale": false
+              },
+              "ability": "wis",
+              "actionType": "",
+              "attackBonus": "",
+              "chatFlavor": "",
+              "critical": {
+                "threshold": null,
+                "damage": ""
+              },
+              "damage": {
+                "parts": [
+                  [
+                    "2d6",
+                    "fire"
+                  ]
+                ],
+                "versatile": ""
+              },
+              "formula": "",
+              "save": {
+                "ability": "dex",
+                "dc": 16,
+                "scaling": "flat"
+              },
+              "type": {
+                "value": "monster",
+                "subtype": ""
+              },
+              "requirements": "",
+              "recharge": {
+                "value": null,
+                "charged": false
+              }
+            },
+            "effects": [
+              {
+                "_id": "F1b4ptb50eMLXX3e",
+                "name": "Аура сферы 2й круг",
+                "changes": [
+                  {
+                    "key": "flags.midi-qol.OverTime",
+                    "value": "turn=end,damageRoll=2d6,damageType=fire,\nsaveDC=@attributes.spelldc,saveAbility=dex,\nsaveDamage=halfdamage,saveRemove=false,\nlabel=Аура",
+                    "mode": 5,
+                    "priority": 20
+                  }
+                ],
+                "disabled": false,
+                "duration": {
+                  "startTime": null,
+                  "seconds": null,
+                  "combat": null,
+                  "rounds": 10,
+                  "turns": null,
+                  "startRound": null,
+                  "startTurn": null
+                },
+                "description": "",
+                "icon": "modules/laaru-dnd5-hw/assets/icons/spell/phb-flaming-sphere.webp",
+                "origin": "Actor.ApwAgzdvkXmIeUW2.Item.9vZLtGoZDbC1dHHD",
+                "tint": null,
+                "transfer": false,
+                "statuses": [],
+                "flags": {
+                  "times-up": {
+                    "isPassive": false
+                  },
+                  "dae": {
+                    "disableIncapacitated": false,
+                    "selfTarget": false,
+                    "selfTargetAlways": false,
+                    "dontApply": false,
+                    "stackable": "noneName",
+                    "showIcon": false,
+                    "durationExpression": "",
+                    "macroRepeat": "none",
+                    "specialDuration": []
+                  },
+                  "ActiveAuras": {
+                    "isAura": true,
+                    "aura": "All",
+                    "nameOverride": "",
+                    "radius": "7",
+                    "alignment": "",
+                    "type": "",
+                    "customCheck": "",
+                    "ignoreSelf": true,
+                    "height": false,
+                    "hidden": false,
+                    "displayTemp": true,
+                    "hostile": false,
+                    "onlyOnce": false,
+                    "wallsBlock": "false"
+                  }
+                }
+              }
+            ],
+            "folder": null,
+            "sort": 0,
+            "ownership": {
+              "default": 0,
+              "5xzZmOc0eskDU5fw": 3,
+              "DVXRipUnLkiAw93C": 3,
+              "Pjz5fak4ROQCts3S": 3
+            },
+            "flags": {
+              "midi-qol": {
+                "effectActivation": false,
+                "removeAttackDamageButtons": "default",
+                "itemCondition": "",
+                "reactionCondition": "",
+                "otherCondition": "",
+                "effectCondition": "",
+                "onUseMacroParts": {
+                  "items": []
+                }
+              },
+              "midiProperties": {
+                "nodam": false,
+                "fulldam": false,
+                "halfdam": false,
+                "autoFailFriendly": false,
+                "autoSaveFriendly": true,
+                "rollOther": false,
+                "critOther": false,
+                "offHandWeapon": false,
+                "magicdam": false,
+                "magiceffect": false,
+                "concentration": false,
+                "noConcentrationCheck": false,
+                "toggleEffect": false,
+                "ignoreTotalCover": false,
+                "confirmTargets": "never",
+                "saveDamage": "default",
+                "bonusSaveDamage": "default"
+              },
+              "enhanced-terrain-layer": {
+                "multiple": null,
+                "elevation": null,
+                "depth": null,
+                "environment": ""
+              },
+              "core": {
+                "sourceId": "Actor.UrfNstRaYIge4y9j.Item.KPLgrFtZvwlFaWpA"
+              },
+              "scene-packer": {
+                "hash": "797f0f6ae57af3df2587b65b39a60bcb678dbc64"
+              },
+              "tidy5e-sheet": {
+                "favorite": true
+              },
+              "LocknKey": {
+                "IDKeysFlag": "",
+                "RemoveKeyonUseFlag": false,
+                "LPFormulaFlag": "",
+                "LPFormulaOverrideFlag": false,
+                "LBFormulaFlag": "",
+                "LBFormulaOverrideFlag": false,
+                "ReplacementItemFlag": ""
+              }
+            },
+            "_stats": {
+              "systemId": "dnd5e",
+              "systemVersion": "2.4.1",
+              "coreVersion": "11.315",
+              "createdTime": 1702294272921,
+              "modifiedTime": 1710438723354,
+              "lastModifiedBy": "Pjz5fak4ROQCts3S"
+            }
+          },
+          "transfer": false,
+          "token": "Scene.NhBOZ9uCstvflxNo.Token.68hok2smJB00kEmg"
+        },
+        "ActiveAuras": {
+          "isAura": true,
+          "aura": "All",
+          "nameOverride": "",
+          "radius": "7",
+          "alignment": "",
+          "type": "",
+          "customCheck": "",
+          "ignoreSelf": true,
+          "height": false,
+          "hidden": false,
+          "displayTemp": true,
+          "hostile": false,
+          "onlyOnce": false,
+          "wallsBlock": "false"
+        },
+        "midi-qol": {
+          "castData": {
+            "castLevel": 0,
+            "itemUuid": "Actor.RVkDVPQBVDQX965k.Item.xVzXEcktIHrbH7I6"
+          }
+        }
+      },
+      "_key": "!actors.effects!RVkDVPQBVDQX965k.xUlLqhhMywIBP7Ya"
+    }
+  ],
+  "folder": "dTWHBO3aNofrTM5N",
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.jb2a_patreon.jb2a-actors.Actor.crgwzS3oJOgSHZng"
+    },
+    "scene-packer": {
+      "hash": "73dfd01e2810e109085ecbdb735437b6f5a5c8be"
+    },
+    "midi-qol": {
+      "concentration-damage": 0
+    },
+    "tidy5e-sheet": {
+      "death": {
+        "success": 0,
+        "failure": 0
+      },
+      "maxPreparedSpells": null,
+      "gender": "",
+      "age": "",
+      "height": "",
+      "weight": "",
+      "eyes": "",
+      "skin": "",
+      "hair": "",
+      "notes1": {
+        "name": ""
+      },
+      "notes2": {
+        "name": ""
+      },
+      "notes3": {
+        "name": ""
+      },
+      "notes4": {
+        "name": ""
+      },
+      "allow-edit": true
+    },
+    "combatbooster": {
+      "recentItems": [
+        "xVzXEcktIHrbH7I6"
+      ]
+    }
+  },
+  "system": {
+    "abilities": {
+      "str": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "dex": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "con": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "int": {
+        "value": 22,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "wis": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      },
+      "cha": {
+        "value": 10,
+        "proficient": 0,
+        "max": null,
+        "bonuses": {
+          "check": "",
+          "save": ""
+        }
+      }
+    },
+    "attributes": {
+      "ac": {
+        "flat": 0,
+        "calc": "flat",
+        "formula": ""
+      },
+      "hp": {
+        "value": 1,
+        "max": 1,
+        "temp": 9999,
+        "tempmax": null,
+        "formula": ""
+      },
+      "init": {
+        "ability": "",
+        "bonus": "0"
+      },
+      "movement": {
+        "burrow": 0,
+        "climb": 0,
+        "fly": 0,
+        "swim": 0,
+        "walk": 30,
+        "units": "ft",
+        "hover": false
+      },
+      "attunement": {
+        "max": 3
+      },
+      "senses": {
+        "darkvision": 0,
+        "blindsight": 0,
+        "tremorsense": 0,
+        "truesight": 0,
+        "units": "ft",
+        "special": ""
+      },
+      "spellcasting": "int",
+      "death": {
+        "success": 0,
+        "failure": 0
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "",
+        "public": ""
+      },
+      "alignment": "",
+      "race": null,
+      "type": {
+        "value": "",
+        "subtype": "",
+        "swarm": "",
+        "custom": ""
+      },
+      "environment": "",
+      "cr": 1,
+      "spellLevel": 0,
+      "source": {}
+    },
+    "traits": {
+      "size": "med",
+      "di": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dr": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "dv": {
+        "value": [],
+        "bypasses": [],
+        "custom": ""
+      },
+      "ci": {
+        "value": [],
+        "custom": ""
+      },
+      "languages": {
+        "value": [],
+        "custom": ""
+      }
+    },
+    "currency": {
+      "pp": 0,
+      "gp": 0,
+      "ep": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "skills": {
+      "acr": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ani": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "arc": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ath": {
+        "value": 0,
+        "ability": "str",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "dec": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "his": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ins": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "itm": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "inv": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "med": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "nat": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prc": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "prf": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "per": {
+        "value": 0,
+        "ability": "cha",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "rel": {
+        "value": 0,
+        "ability": "int",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "slt": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "ste": {
+        "value": 0,
+        "ability": "dex",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      },
+      "sur": {
+        "value": 0,
+        "ability": "wis",
+        "bonuses": {
+          "check": "",
+          "passive": ""
+        }
+      }
+    },
+    "tools": {},
+    "spells": {
+      "spell1": {
+        "value": 0,
+        "override": null
+      },
+      "spell2": {
+        "value": 0,
+        "override": null
+      },
+      "spell3": {
+        "value": 0,
+        "override": null
+      },
+      "spell4": {
+        "value": 0,
+        "override": null
+      },
+      "spell5": {
+        "value": 0,
+        "override": null
+      },
+      "spell6": {
+        "value": 0,
+        "override": null
+      },
+      "spell7": {
+        "value": 0,
+        "override": null
+      },
+      "spell8": {
+        "value": 0,
+        "override": null
+      },
+      "spell9": {
+        "value": 0,
+        "override": null
+      },
+      "pact": {
+        "value": 0,
+        "override": null
+      }
+    },
+    "bonuses": {
+      "mwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rwak": {
+        "attack": "",
+        "damage": ""
+      },
+      "msak": {
+        "attack": "",
+        "damage": ""
+      },
+      "rsak": {
+        "attack": "",
+        "damage": ""
+      },
+      "abilities": {
+        "check": "",
+        "save": "",
+        "skill": ""
+      },
+      "spell": {
+        "dc": ""
+      }
+    },
+    "resources": {
+      "legact": {
+        "value": 0,
+        "max": 0
+      },
+      "legres": {
+        "value": 0,
+        "max": 0
+      },
+      "lair": {
+        "value": false,
+        "initiative": 0
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "Pjz5fak4ROQCts3S": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "tagger": {
+        "tags": ""
+      }
+    },
+    "name": "Flaming Sphere - Orange",
+    "displayName": 0,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "actorLink": false,
+    "disposition": 0,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "randomImg": false,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.16,
+      "angle": 360,
+      "bright": 20,
+      "color": "#ffda75",
+      "coloration": 1,
+      "dim": 40,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": "torch",
+        "speed": 1,
+        "intensity": 1,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5
+    },
+    "texture": {
+      "src": "modules/jb2a_patreon/Library/2nd_Level/Flaming_Sphere/FlamingSphere_01_Orange_200x200.webm",
+      "tint": null,
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "appendNumber": false,
+    "prependAdjective": false,
+    "detectionModes": []
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.1",
+    "coreVersion": "11.315",
+    "createdTime": 1702294272921,
+    "modifiedTime": 1713734527741,
+    "lastModifiedBy": "Pjz5fak4ROQCts3S"
+  },
+  "_id": "RVkDVPQBVDQX965k",
+  "sort": 50000,
+  "_key": "!actors!RVkDVPQBVDQX965k"
+}

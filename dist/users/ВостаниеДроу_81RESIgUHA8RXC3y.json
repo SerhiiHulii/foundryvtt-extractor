@@ -1,0 +1,46 @@
+{
+  "name": "ВостаниеДроу",
+  "role": 1,
+  "_id": "81RESIgUHA8RXC3y",
+  "password": "4900cf50caadbbb379ebf8764b36a7f94e18badcb3e7928ff87c4b568d72def0eeae7bf41981590491a541a13c385edb2fd8db1f233ef719cc7437894d4a09ea",
+  "character": "Pww0lZjq77gcELsv",
+  "color": "#2880cc",
+  "pronouns": "",
+  "hotbar": {
+    "8": "0JNUejBxRcMox86D",
+    "9": "VIiPSxnG489hmzzc",
+    "10": "PLYXuBnln3r6YrCs"
+  },
+  "permissions": {},
+  "flags": {
+    "monks-combat-details": {
+      "remember-previous": true,
+      "targets": []
+    },
+    "token-hotbar": {
+      "jHO2xpA4bzZkATMp": {},
+      "0fvcAdx3PL9XaCJW": {},
+      "4EBdTsYkCNs9yDFp": {},
+      "Pww0lZjq77gcELsv": {},
+      "81RESIgUHA8RXC3y": {},
+      "XR97PDf1DCDShDFf": {}
+    },
+    "mobile-sheet": {
+      "mobileMode": true
+    },
+    "automated-evocations": {
+      "companions": []
+    }
+  },
+  "_stats": {
+    "systemId": null,
+    "systemVersion": null,
+    "coreVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "passwordSalt": "53fbba72b443d5aa612ea5f957bab129d5efae7c06838f9134dda09f50353cd0",
+  "avatar": "icons/svg/mystery-man.svg",
+  "_key": "!users!81RESIgUHA8RXC3y"
+}

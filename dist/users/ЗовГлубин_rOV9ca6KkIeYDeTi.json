@@ -1,0 +1,53 @@
+{
+  "name": "ЗовГлубин",
+  "role": 1,
+  "_id": "rOV9ca6KkIeYDeTi",
+  "password": "b5bbba7b995dcc4a8d18d18a77561db61ca3823b53f377d63b837bca4856a99015340cfd99f809df14849d076bf5fca52508b420f7cf1617c4914fadbd6c4d9d",
+  "character": "G7py4G2JtknRe63i",
+  "color": "#2d28cc",
+  "pronouns": "",
+  "hotbar": {
+    "6": "9SRjwDERUwOn7Cpk",
+    "7": "Z47sRzUorPN3pZB7",
+    "8": "GN7NTM3RFuR1vVmG",
+    "9": "TDKMb6l6WstT9RDM",
+    "10": "JsqmS7f2pUBoCjL1"
+  },
+  "permissions": {},
+  "flags": {
+    "monks-combat-details": {
+      "remember-previous": true
+    },
+    "monks-tokenbar": {
+      "position": {
+        "left": 802,
+        "right": "",
+        "top": "",
+        "bottom": 10
+      }
+    },
+    "token-attacher": {
+      "copyPrototypeMap": {
+        "map": {
+          "Token": {}
+        },
+        "grid": {
+          "size": 205,
+          "w": 205,
+          "h": 205
+        }
+      }
+    }
+  },
+  "_stats": {
+    "systemId": null,
+    "systemVersion": null,
+    "coreVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "passwordSalt": "6c7358674e18e681fe633347a13e5342a088479c971cd7def9219c22516c08ab",
+  "avatar": "icons/svg/mystery-man.svg",
+  "_key": "!users!rOV9ca6KkIeYDeTi"
+}

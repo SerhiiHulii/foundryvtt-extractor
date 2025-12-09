@@ -1,0 +1,196 @@
+{
+  "name": "Gamemaster",
+  "role": 4,
+  "_id": "Pjz5fak4ROQCts3S",
+  "password": "d85d1a70552a1f8a18269df23e06613807f13a98fda57477686f3b1ac5bbe55bf4b289fe575ce9ddf4abb39a944d626b77ea6a2c6d722d907e902581d7d4ea3c",
+  "passwordSalt": "4bf2259e245ef6a32ae03d176534d6bc5a8180904c7788a11b036cea22e681e5",
+  "character": null,
+  "color": "#284bcc",
+  "pronouns": "",
+  "hotbar": {
+    "1": "41sEwaq3GmPYcANq",
+    "2": "3NbZEx3OjJddSnLg",
+    "3": "jdugBAucsh7XZneq",
+    "6": "xd1zhck5wHEvA5or",
+    "7": "PIecZuo2zlq6xSLc",
+    "8": "39ksAkpuqQPBWSsI",
+    "9": "CwptzUQquUIii6xx",
+    "10": "6eQT4LUBMsoDjVBc",
+    "11": "S5VBvaAituZsNjTB",
+    "12": "Gl4mumpnEKSefNU9",
+    "13": "AeYkrNspeHknzowa",
+    "14": "SwGDVjkIZCvEYhPQ",
+    "15": "OCS7jhPpcPlGgfUD",
+    "16": "HBXvLnrAmIfhmpDT",
+    "18": "j3GbM8wQdQpDpbYa",
+    "19": "LUK58aYjg1kgWPGU",
+    "20": "9W50ITXDwHkxv13t",
+    "31": "5wY6id4w6YJe3aRx",
+    "32": "BJaMYk942mUgbLaA",
+    "33": "2edHrTpzO6bx5FPf",
+    "38": "hu489qHo2LRxKpHc",
+    "39": "xI7nb7InaScy5NNl",
+    "40": "TE77hvjr4MEoyJOZ"
+  },
+  "permissions": {},
+  "flags": {
+    "monks-tokenbar": {
+      "position": {
+        "left": 111,
+        "right": null,
+        "top": null,
+        "bottom": 235
+      }
+    },
+    "monks-combat-details": {
+      "remember-previous": true,
+      "combat-position": {
+        "width": 300,
+        "height": 568.5555419921875,
+        "left": 1824.6669921875,
+        "top": 101.99998474121094,
+        "scale": 1,
+        "zIndex": 107
+      },
+      "targets": []
+    },
+    "dice-so-nice": {
+      "welcomeMessageShown": true
+    },
+    "automated-evocations": {
+      "companions": []
+    },
+    "token-action-hud": {
+      "categories": {
+        "utility": {
+          "title": "Вспомогательное",
+          "id": "utility",
+          "push": false,
+          "core": true
+        }
+      }
+    },
+    "monks-enhanced-journal": {
+      "tabs": [
+        {
+          "id": "ripsVPuMW1mxcOjz",
+          "text": "Заклинания Изобретателя",
+          "active": true,
+          "history": [
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.FiULx6TITbFSZV5H",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.0xtNgHu3sNwPjAo2",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.lCYkxlFlkhxLEVLw",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.jj3ixZhtsJUCHuc5",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.DgROefUiG5ksXkfi",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.jj3ixZhtsJUCHuc5",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.DgROefUiG5ksXkfi",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.jj3ixZhtsJUCHuc5",
+            "Compendium.laaru-dnd5-hw.intro.JournalEntry.DgROefUiG5ksXkfi",
+            "Compendium.laaru-dnd5-hw.monsters.Actor.XsP5pf6kbETG4w3J"
+          ],
+          "entityId": "Compendium.laaru-dnd5-hw.intro.JournalEntry.FiULx6TITbFSZV5H"
+        },
+        {
+          "id": "cJIWVzEQ7OK1pkZy",
+          "text": "New Tab",
+          "active": false,
+          "history": []
+        }
+      ],
+      "_recentlyViewed": [
+        {
+          "id": "FiULx6TITbFSZV5H",
+          "uuid": "Compendium.laaru-dnd5-hw.intro.JournalEntry.FiULx6TITbFSZV5H",
+          "name": "Заклинания Изобретателя"
+        },
+        {
+          "id": "0xtNgHu3sNwPjAo2",
+          "uuid": "Compendium.laaru-dnd5-hw.intro.JournalEntry.0xtNgHu3sNwPjAo2",
+          "name": "Заклинания Барда"
+        },
+        {
+          "id": "lCYkxlFlkhxLEVLw",
+          "uuid": "Compendium.laaru-dnd5-hw.intro.JournalEntry.lCYkxlFlkhxLEVLw",
+          "name": "Заклинания Друида"
+        },
+        {
+          "id": "jj3ixZhtsJUCHuc5",
+          "uuid": "Compendium.laaru-dnd5-hw.intro.JournalEntry.jj3ixZhtsJUCHuc5",
+          "name": "Заклинания Чародея"
+        },
+        {
+          "id": "DgROefUiG5ksXkfi",
+          "uuid": "Compendium.laaru-dnd5-hw.intro.JournalEntry.DgROefUiG5ksXkfi",
+          "name": "Заклинания Колдуна"
+        }
+      ],
+      "pagestate": {
+        "FiULx6TITbFSZV5H": {
+          "scrollPositions": {
+            "": {
+              "scrollable": [
+                0,
+                200
+              ]
+            }
+          }
+        }
+      }
+    },
+    "token-hotbar": {
+      "XR97PDf1DCDShDFf": {},
+      "G7py4G2JtknRe63i": {},
+      "Pjz5fak4ROQCts3S": {
+        "1": "cRShxSaKMxmsvGLX"
+      },
+      "Pww0lZjq77gcELsv": {}
+    },
+    "custom-hotbar": {
+      "chbMacroMap": [
+        null,
+        "JwWKTrhhBAEpVL84",
+        "TS3pzA4m7QsaKD4J",
+        null,
+        null,
+        null,
+        null,
+        "oAVQCdqMvPwVaxO1"
+      ],
+      "corePrimaryColor": "#00000080",
+      "coreBorderColor": "#000000ff",
+      "coreBorderColorActive": "#ff6400",
+      "coreBorderColorInactive": "#939799ff",
+      "coreZeroXPos": true,
+      "coreZeroYPos": true,
+      "chbPrimaryColor": "#00000080",
+      "chbBorderColor": "#000000ff",
+      "chbBorderColorActive": "#ff6400ff",
+      "chbBorderColorInactive": "#939799ff",
+      "chbZeroXPos": true,
+      "chbXPos": 220,
+      "chbZeroYPos": false,
+      "chbYPos": 53
+    },
+    "token-attacher": {
+      "copyPrototypeMap": {
+        "map": {
+          "Token": {}
+        },
+        "grid": {
+          "size": 205,
+          "w": 205,
+          "h": 205
+        }
+      }
+    }
+  },
+  "_stats": {
+    "systemId": null,
+    "systemVersion": null,
+    "coreVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!users!Pjz5fak4ROQCts3S"
+}
